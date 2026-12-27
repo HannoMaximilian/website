@@ -22,6 +22,7 @@ December 2026. The owner writes all texts himself - do not invent or "improve" c
   rule **"apex to www"** (301) - do not delete either one.
 - `workers_dev` and `preview_urls` are off: the site only exists at `www.hannozang.com`.
 - Cloudflare serves `/aboutme.html` as `/aboutme` (redirects), so URLs in the address bar have no `.html`.
+- "Always Use HTTPS" is enabled in Cloudflare (SSL/TLS -> Edge Certificates): `http://` redirects to `https://`.
 - **History:** until Dec 2026 the site ran from an Azure Storage static website behind Azure Front Door (expensive).
   Front Door was already removed; the Azure storage account for the site was deleted on 2026-12-27.
   A separate Azure storage account `fotostoragehanno1` (resource group `FotoStorage`) holds the owner's large
