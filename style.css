@@ -1,4 +1,20 @@
-@import url('https://fonts.googleapis.com/css?family=Lato');
+/* Lato (SIL Open Font License 1.1), self-hosted - see vendor/fonts/LICENSE-Lato.txt */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('vendor/fonts/lato-latin-ext-400.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('vendor/fonts/lato-latin-400.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 
 
@@ -199,7 +215,6 @@ body {
   /*text-align: start; Somehow not working*/ 
   color: #CFCFCF; 
   font-size: 16px;
-  font-family:'Avenir LT W01 45 Book';
 
 }
 /* Fix for getting Controls outside of image carousel */
@@ -230,11 +245,30 @@ This is for if i want to move the arrows
 
 */
 
-.fa-angle-left,
-.fa-angle-right {
-  color:red;
-  opacity: 1.0;
+/* Red chevrons for the carousel controls (replaces the former Font Awesome icons) */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  filter: none;
+}
+.carousel-control-prev-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='red' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='M10.5 2.5 5 8l5.5 5.5'/%3e%3c/svg%3e");
+}
+.carousel-control-next-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='red' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpath d='M5.5 2.5 11 8l-5.5 5.5'/%3e%3c/svg%3e");
+}
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 1;
+}
 
+/* Red arrow used as a bullet in the project descriptions */
+.bullet-arrow {
+  color: red;
+  font-size: 24px;
+  line-height: 1;
+  padding-top: 5px;
 }
 
 
@@ -344,3 +378,54 @@ Extra (xl) large devices (large desktops, 1200px and up)
 
 
 
+
+
+/*--- Restore Bootstrap 4 look after the upgrade to Bootstrap 5 --*/
+/* Links were only underlined on hover in Bootstrap 4 */
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Navbar colors (Bootstrap 4 "navbar-light"): beat the global a:link / a:visited colors above */
+.navbar-light .navbar-brand,
+.navbar-light .navbar-brand:link,
+.navbar-light .navbar-brand:visited,
+.navbar-light .navbar-brand:hover {
+  color: rgba(0, 0, 0, 0.9);
+  text-decoration: none;
+}
+.navbar-light .navbar-nav .nav-link,
+.navbar-light .navbar-nav .nav-link:link,
+.navbar-light .navbar-nav .nav-link:visited {
+  color: rgba(0, 0, 0, 0.5);
+  text-decoration: none;
+}
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:focus {
+  color: rgba(0, 0, 0, 0.7);
+}
+/* current page stays red (the earlier #selected rule has !important) */
+
+/* Small "deprecated" tag underneath the Projects menu item */
+.deprecated-tag {
+  display: block;
+  width: max-content;
+  margin: -2px auto 0;
+  padding: 0 4px;
+  font-size: 0.45rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #8a8a8a;
+  border-radius: 2px;
+}
+@media (max-width: 575.98px) {
+  .deprecated-tag {
+    margin-left: 0;
+  }
+}
