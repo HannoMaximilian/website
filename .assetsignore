@@ -8,3 +8,4 @@ wrangler.jsonc
 README.md
 open_topics.md
 node_modules
+.wrangler
