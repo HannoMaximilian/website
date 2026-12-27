@@ -1,0 +1,10 @@
+# Files that are in the repository but must not be published on the website
+.assetsignore
+.gitignore
+.git
+.claude
+.DS_Store
+wrangler.jsonc
+README.md
+open_topics.md
+node_modules
