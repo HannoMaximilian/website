@@ -11,3 +11,5 @@ node_modules
 .wrangler
 CLAUDE.md
 tools
+
+articles/**/*.md
