@@ -1,6 +1,6 @@
 # Thoughts on the personal knowledge base
 
-*Text as provided by Hanno (small typo fixes only: "und" -> "and", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right"; the unclear "in which kind of ensure" is left as written). The expandable section "My current Knowledge Base setup" contains made-up placeholder text. Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
+*Text as provided by Hanno (small typo fixes only: "und" -> "and", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right", "ungovered" -> "ungoverned"; the unclear "in which kind of ensure" is left as written). The expandable section "My current Knowledge Base setup" contains made-up placeholder text. Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
 
 All unorganized persons are alike, each organized person is organized in a different way.
 
@@ -26,4 +26,8 @@ The exact mechanisms/rituals/times of doing this are surely very individual, so 
 
 If I think about my knowledge base in a "visual" way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are forced into a set of categories with dedicated "expectations" on what information the node of that category should carry, so we have some level of quality guarantee here as well.
 
-If I then compare this "Second Brain" to a "Company Brain" ...
+Apart from the personal "Second Brain", most people also can leverage a sort of "Company Brain". At Databricks, we are blessed to be able to use our own product, Unity Ontology in combination with Genie One. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Genie Pages, Snippets), some "automatic/derived/ungoverned".
+
+Over the next weeks/months integrate my personal knowledge base with the company brain. Thinking about the task literally "graphically", it seems obvious that I need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology
+- **Deterministic:** referencing pages/snippets
+- **Loosely:** declaring only the connecting point from my end, and trusting Genie One to make the connection dynamically
