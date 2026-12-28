@@ -1,4 +1,4 @@
-# Personal Knowledge Base
+# Thoughts on the personal knowledge base
 
 *Text as provided by Hanno (small typo fixes only: "und" -> "and", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right"; the unclear "in which kind of ensure" is left as written). The expandable section "My current Knowledge Base setup" contains made-up placeholder text. Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
 
