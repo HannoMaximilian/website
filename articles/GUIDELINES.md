@@ -38,8 +38,8 @@ Not every file has to exist from the start. `outline.md` comes first.
 2. **Draft:** Hanno writes (or dictates); Claude reviews for flow, gaps, contradictions, tone.
 3. **Fact check:** every source and claim in `sources.md` is verified.
 4. **Privacy check:** nothing from work or employer, no personal data of others.
-5. **Publish:** convert to an HTML page in the site's style (navbar/footer copied from an existing page, see `CLAUDE.md`),
-   add it to a navigation entry or index, run `tools/smoke-test.js`, merge to `master`.
+5. **Publish:** convert to an HTML page in `writing/<slug>.html` (navbar/footer copied from `writing/personal-knowledge-base.html`,
+   see `CLAUDE.md`), add it to the list in `writing.html`, run `tools/smoke-test.js`, merge to `master`.
 6. **LinkedIn:** write `linkedin.md` (short teaser, link to the article), post after the deploy is live.
 
 ## Technical notes

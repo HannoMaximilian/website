@@ -12,7 +12,7 @@ Feel free to reuse the design of the website (but not my content: texts and phot
 
 | Path | What |
 |---|---|
-| `index.html`, `aboutme.html`, `photography.html`, `projects.html` | Main pages |
+| `index.html`, `aboutme.html`, `photography.html`, `writing.html` | Main pages |
 | `china.html`, `ethiopia.html`, `iran.html`, `pakistan.html` | Photo galleries (Bootstrap carousels) |
 | `privacy_en.html`, `privacy_de.html` | Short privacy notices (no Impressum on purpose) |
 | `projects/` | Old project write-ups, no longer linked from anywhere (kept at their URLs) |

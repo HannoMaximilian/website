@@ -39,8 +39,10 @@ December 2026. The owner writes all texts himself - do not invent or "improve" c
   (This is not legal advice; it was discussed and decided by the owner.)
 - **Contact email** appears only on the privacy pages, obfuscated as `hanno(d0t)zang(at)gmail(d0t)com`.
   He removed LinkedIn and the email from the About page on purpose.
-- **Projects page** is just an explanatory text. The three old project pages in `projects/` still exist at their
-  URLs but nothing links to them. The nav item has a small grey "deprecated" tag (`.deprecated-tag`).
+- **Writing page** (`writing.html`, formerly Projects) lists the articles; each article is an HTML page in `writing/`
+  (paths with `../`, like `projects/`). Drafts and working notes live in `articles/` (see `articles/GUIDELINES.md`;
+  its `.md` files are excluded in `.assetsignore`). The old Projects intro text was dropped; the three old pages in
+  `projects/` still exist at their URLs but nothing links to them. `/projects` no longer exists.
 - **Images** in `img/` are web-sized and tracked in git (about 13 MB). Originals live elsewhere (`img_large/` is gitignored).
 - Navbar and footer are copy-pasted into every page (13 HTML files, `projects/` pages use `../` paths).
   A nav change means editing all of them (a small Python/sed script works). `id="selected"` marks the current page.

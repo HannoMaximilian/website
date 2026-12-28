@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 const B = (process.argv[2] || 'http://127.0.0.1:8765/').replace(/\/?$/, '/');
 const norm = u => u.replace(/\.html$/, '').replace(/\/$/, '');
 const pages = ['index.html', 'aboutme.html', 'photography.html', 'china.html', 'ethiopia.html', 'iran.html',
-  'pakistan.html', 'projects.html', 'projects/investment_insight.html', 'projects/technologymap.html',
+  'pakistan.html', 'writing.html', 'writing/personal-knowledge-base.html', 'projects/investment_insight.html', 'projects/technologymap.html',
   'projects/website.html', 'privacy_en.html', 'privacy_de.html'];
 const fails = [];
 const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails.push(m); };
@@ -36,7 +36,7 @@ const at = (p, path) => norm(p.url()) === norm(B + path);
   await go('index.html');
   ok((await p.evaluate(async () => { await document.fonts.ready; return [...document.fonts].map(f => f.family + f.status); })).includes('Latoloaded'), 'Lato webfont loaded');
 
-  for (const [label, url] of [['About Me', 'aboutme.html'], ['Photography', 'photography.html'], ['Projects', 'projects.html'], ['Home', 'index.html']]) {
+  for (const [label, url] of [['About Me', 'aboutme.html'], ['Photography', 'photography.html'], ['Writing', 'writing.html'], ['Home', 'index.html']]) {
     await click(`nav a.nav-link:text-is("${label}")`); ok(at(p, url) || (url === 'index.html' && at(p, '')), `navbar ${label}`);
   }
   for (const g of ['pakistan', 'ethiopia', 'iran', 'china']) {
@@ -49,6 +49,8 @@ const at = (p, path) => norm(p.url()) === norm(B + path);
   }
   await go('index.html'); await click('#footer a:text-is("Privacy")'); ok(at(p, 'privacy_en.html'), 'footer Privacy link');
   await click('a:text-is("Deutsche Version")'); ok(at(p, 'privacy_de.html'), 'EN -> DE privacy link');
+  await go('writing.html'); await click('a:text-is("Personal Knowledge Base")'); ok(at(p, 'writing/personal-knowledge-base.html'), 'writing -> article');
+  await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'article page: relative navbar link');
   await go('projects/website.html'); await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'projects/ page: relative navbar link');
   await go('projects/website.html'); await click('#footer a:text-is("Datenschutz")'); ok(at(p, 'privacy_de.html'), 'projects/ page: relative footer link');
   await go('projects/technologymap.html');
