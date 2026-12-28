@@ -442,3 +442,10 @@ a:hover {
 .article h2 { margin-bottom: 4px; }
 .article h4 { margin-top: 34px; }
 .article .side-note { margin: 28px 0; padding: 14px 18px; border-left: 3px solid red; background: #f6f6f6; font-size: 0.97rem; line-height: 1.65; }
+
+/* Expandable section inside articles (native <details>, no JavaScript) */
+.article details.expandable { margin: 24px 0; border: 1px solid #ddd; border-radius: 4px; background: #fafafa; }
+.article details.expandable summary { cursor: pointer; padding: 10px 16px; font-weight: 700; list-style-position: inside; }
+.article details.expandable summary:hover { color: red; }
+.article details.expandable[open] summary { border-bottom: 1px solid #ddd; }
+.article .expandable-body { padding: 4px 18px 8px; font-size: 0.97rem; line-height: 1.65; }

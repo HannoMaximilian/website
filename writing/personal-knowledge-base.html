@@ -46,44 +46,38 @@
     <div class="col-xl-7 col-lg-8 col-sm-10 col-xs-11 pb-5 article">
         <p class="article-meta"><a href="../writing.html">&larr; Writing</a></p>
         <h2>Personal Knowledge Base</h2>
-        <p class="article-meta">December 2026 &middot; <em>Preview: placeholder text, to be rewritten</em></p>
+        <p class="article-meta">December 2026</p>
 
-        <p>I have always been a bit fascinated by capturing and storing knowledge. Notes, structures, ways of putting things in a place where I can find them again. Simon once said something that stuck with me: attention is scarce, not information. I think that is exactly why I care. If attention is the bottleneck, then how what I know is arranged matters a lot.</p>
-        <p>Lately, a large part of my work happens together with AI agents, and that changed the question. It is no longer only &ldquo;can I find this again?&rdquo;, but &ldquo;does my agent know what I know?&rdquo;. We act together, so we both need all the knowledge.</p>
+        <p>All unorganized persons are alike, each organized person is organized in a different way.</p>
 
-        <h4>The spark</h4>
-        <p>The spark was Andrej Karpathy&rsquo;s idea of an LLM Wiki: let a model maintain a wiki of knowledge for you instead of re-reading raw documents every time. I want to credit it clearly, because without it I would probably not have started. My version is built with Obsidian and Claude Code, and it differs in two ways: it has more structure, and it is stricter about what gets in. I should be honest, though: my rules are messy, partly contradictory, and in some places Karpathy&rsquo;s approach is simply simpler and probably better.</p>
-
-        <h4>Why I could not just hand it over</h4>
-        <p>I never felt comfortable handing everything to the agent. Agents misunderstand things. They take a passing mention far too seriously. And the same input does not always give the same result.</p>
-        <p>Kahneman would call that noise. With a human colleague I accept it, especially from a junior: people vary, and part of the deal is that they learn. But this is <em>my</em> agent. It should act the way I would. So for the agent, variation is not charm, it is a defect. Fixed rules are my way of reducing it.</p>
-        <p>And this is where I think the real blocker is. Further automation is not held back by the agent acting incorrectly when it has the right information. It is held back by my trust that it really knows everything it needs to know, and that what it knows is correct. A lot of my time goes into exactly that.</p>
-
-        <h4>A net with a few fixed points</h4>
-        <p>I picture the knowledge base as a network of information points that connect with each other, an ontology, if you like. The connecting is the point; it is not just about loading context into a prompt. Some nodes in this net are fixed. I declare them, I keep them solid and grounded, and they make sure the net does not slowly slide into a wrong shape. The agent may grow the net, but only where I allow it, and I watch every change.</p>
-
-        <h4>Hunting conflicts</h4>
-        <p>The part I enjoy most is conflicts. When two pieces of knowledge contradict each other, I do not want the newer one to quietly overwrite the older one. I want to see it. Resolving a conflict is how I find out what is actually true. For completeness I do the opposite: I let the agent grill me with questions, and I look for more sources of information.</p>
-        <p>Meeting transcripts turned out to be very valuable here. They bring in opinions I could not have come up with myself, partly because they come from different interests. They lead to good discussions, and they introduce a bit of chaos, as if the net gets pushed a little.</p>
-
-        <aside class="side-note">
-            <strong>Side note: noise and clarity.</strong> In a workshop, everyone answers an estimation question by placing a mark on an axis, and the spread then drives the discussion. Spread between people is not noise to be removed; it is signal, the other side of Kahneman. What matters is <em>whose</em> spread it is. Institutions handle this with fixed admission rules: not everyone&rsquo;s answer counts the same in every matter.
-        </aside>
-
-        <h4>It is for me, too</h4>
-        <p>What surprised me: the questions and the conflicts are not only good for the agent. They force me to bring clarity to myself. It no longer feels like I am wasting time teaching the agent what it should know. We are building knowledge together. Manual work for clarity is still needed, partly because I hold the agent to my personal standards, not the ones I would have for a junior.</p>
-
-        <aside class="side-note">
-            <strong>Side note: the same pattern in companies.</strong> Databricks describes something similar with its Unity Ontology (as I understand it): <em>pages</em> are declared, certified knowledge; <em>suggestions and drafts</em> are published by a person; <em>learned knowledge</em> is built automatically and ranked lower. They chose to keep people in control of the core. The difference to my vault: they resolve conflicts by ranking, I hunt them. Allemang and Sequeda&rsquo;s work on semantic web and knowledge graphs is a good light reference for the underlying ideas.
-        </aside>
-
-        <h4>Where I stand, for now</h4>
-        <p>My tentative stance: the agent should grow the net, but a person should own the core, and contradictions deserve attention instead of silent resolution. I am not sure about much beyond that. A few open questions:</p>
+        <p>Throughout my career I was always unhappy about a tension between two things. On the one side, I felt a great relief from bringing clarity into fuzzy and messy topics. On the other hand, I never felt as if I could reliably persist the new-won clarity. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:</p>
         <ul>
-            <li>Do I want an agent that only mirrors me?</li>
-            <li><em>(open question 2 - still to be found)</em></li>
-            <li><em>(open question 3 - still to be found)</em></li>
+            <li>Keeping notes really up to date is a lot of work, it requires time that one needs to block</li>
+            <li>Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.</li>
         </ul>
+
+        <p>When Andrej Karpathy shared his &ldquo;Second Brain&rdquo; (<a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener">instructions for your agent on how to build a personal Wiki using Markdown files</a>), this obviously solved both problems:</p>
+        <ul>
+            <li>Your agent would do the work of choosing a structure and creating/maintaining notes</li>
+            <li>Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this</li>
+        </ul>
+
+        <p>Since I started using this idea, a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.</p>
+
+        <details class="expandable">
+            <summary>My current Knowledge Base setup</summary>
+            <div class="expandable-body">
+                <p><em>(Placeholder text, made up to preview the expandable section.)</em></p>
+                <p>My vault lives in a single folder of Markdown files that I open with Obsidian. The agent reads and writes the same files, so there is no separate &ldquo;agent memory&rdquo;: what I can see is exactly what it knows.</p>
+                <ul>
+                    <li><strong>Inbox:</strong> raw material goes in first, such as meeting transcripts and quick thoughts. Nothing in the inbox counts as knowledge yet.</li>
+                    <li><strong>Notes:</strong> the agent turns inbox material into short notes and links them to related ones.</li>
+                    <li><strong>Anchors:</strong> a small set of notes that I declare as fixed. The agent never changes them without asking me.</li>
+                    <li><strong>Rules:</strong> one file that describes how things are named, linked and checked. It is messy and still growing.</li>
+                </ul>
+                <p>Every change the agent makes shows up as a diff that I review before it becomes part of the vault.</p>
+            </div>
+        </details>
 </div>
 </div>
 </div>
