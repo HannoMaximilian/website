@@ -434,12 +434,13 @@ a:hover {
 /* Writing section: article list and article pages */
 .article-list { list-style: none; padding-left: 0; margin-top: 30px; }
 .article-list li { margin-bottom: 28px; }
-.article-card, .article-card:hover { display: flex; gap: 20px; align-items: center; text-decoration: none; color: #212529; }
+.article-card, .article-card:hover, .article-card:active, .article-card:focus, .article-card:visited { display: flex; gap: 20px; align-items: center; text-decoration: none; color: #212529; }
 .article-card img { width: 120px; height: 120px; object-fit: cover; border: 1px solid #ddd; flex-shrink: 0; }
 .article-card-text { display: flex; flex-direction: column; gap: 6px; }
 .article-card .article-title { font-size: 1.25rem; font-weight: 400; color: red; }
 .article-card .article-meta { color: #777; }
 .article-card .article-teaser { font-family: Lato; color: #212529; }
+.article-card:hover *, .article-card:active *, .article-card:focus * { text-decoration: none; }
 @media (max-width: 575px) {
   /* mobile: small square left of the title (height of two title lines), date and summary below */
   .article-card { display: grid; grid-template-columns: 60px 1fr; grid-template-areas: "img title" "meta meta" "teaser teaser"; column-gap: 14px; row-gap: 8px; align-items: center; }
