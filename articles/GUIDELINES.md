@@ -31,6 +31,10 @@ articles/
     linkedin.md              the LinkedIn post text that links to the article
     (images, e.g. figures)   only web-sized files
 ```
+
+Every article also gets an abstract rectangular (16:9) cover graphic for the Writing page, saved as `img/writing/<slug>.svg`
+(or a web-sized image), pointing in the direction of the article without illustrating it literally.
+
 Not every file has to exist from the start. `outline.md` comes first.
 
 ## Workflow
