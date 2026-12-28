@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Bold flat shapes in red, charcoal and sand joined by thick curving strokes">
-<rect width="600" height="450" fill="#efe6d6"/>
-<path d="M0 330 Q150 250 300 320 T600 270 V450 H0Z" fill="#e2d4bb"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Bold flat shapes in red, charcoal and sand joined by thick curving strokes">
+<rect width="600" height="600" fill="#efe6d6"/>
+<g transform="translate(0 60)">
+<path d="M0 330 Q150 250 300 320 T600 270 V540 H0Z" fill="#e2d4bb"/>
 <g fill="none" stroke="#2b2b2b" stroke-width="9" stroke-linecap="round">
 <path d="M130 130 Q255 72 390 100"/>
 <path d="M130 130 Q182 237 300 250"/>
@@ -14,4 +15,5 @@
 <circle cx="300" cy="250" r="46" fill="#f7f3ec" stroke="#2b2b2b" stroke-width="9"/>
 <rect x="64" y="304" width="92" height="92" rx="10" transform="rotate(14 110 350)" fill="#2b2b2b"/>
 <circle cx="470" cy="340" r="56" fill="#e3262b"/>
+</g>
 </svg>
