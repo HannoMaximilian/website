@@ -1,6 +1,6 @@
 # Personal Knowledge Base
 
-*Text as provided by Hanno (small typo fixes only: "und" -> "and", "nots" -> "notes", "extension" -> "extending"). The expandable section "My current Knowledge Base setup" contains made-up placeholder text. Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
+*Text as provided by Hanno (small typo fixes only: "und" -> "and", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right"; the unclear "in which kind of ensure" is left as written). The expandable section "My current Knowledge Base setup" contains made-up placeholder text. Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
 
 All unorganized persons are alike, each organized person is organized in a different way.
 
@@ -12,8 +12,18 @@ When Andrej Karpathy shared his "Second Brain" ([instructions for your agent on 
 - Your agent would do the work of choosing a structure and creating/maintaining notes
 - Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this
 
-Since I started using this idea, a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.
+Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.
 
 <details><summary>My current Knowledge Base setup</summary>
 (placeholder, see the HTML page)
 </details>
+
+I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:
+- **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision.
+- **Expanding the knowledge frontier:** Purposefully telling the agent to ask me completely new questions that expand what is known. Here I heavily use a modified version of the grill-me skill from Matt Pocock.
+
+The exact mechanisms/rituals/times of doing this are surely very individual, so I will not go too deep here into how I include this into my daily habits. In very short: A lot of the "progress" happens in one bigger dedicated session towards the end of my work day.
+
+If I think about my knowledge base in a "visual" way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are forced into a set of categories with dedicated "expectations" on what information the node of that category should carry, so we have some level of quality guarantee here as well.
+
+If I then compare this "Second Brain" to a "Company Brain" ...
