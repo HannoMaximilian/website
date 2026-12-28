@@ -440,7 +440,7 @@ a:hover {
 .article-card .article-title { font-size: 1.25rem; font-weight: 700; color: darkblue; }
 .article-card:hover .article-title { text-decoration: underline; }
 .article-card .article-teaser { font-family: Lato; color: #212529; }
-@media (max-width: 575px) { .article-card { flex-direction: column; align-items: flex-start; } .article-card img { max-width: 100%; width: 100%; } }
+@media (max-width: 575px) { .article-card { flex-direction: column; align-items: flex-start; } .article-card img { max-width: 120px; } }
 .article-meta { font-size: 0.85rem; color: #777; }
 .article { font-family: Lato; font-size: 1.05rem; line-height: 1.75; }
 .article h2 { margin-bottom: 4px; }
