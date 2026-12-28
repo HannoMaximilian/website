@@ -440,7 +440,15 @@ a:hover {
 .article-card .article-title { font-size: 1.25rem; font-weight: 400; color: red; }
 .article-card:hover .article-title { text-decoration: underline; }
 .article-card .article-teaser { font-family: Lato; color: #212529; }
-@media (max-width: 575px) { .article-card { flex-direction: column; align-items: flex-start; } .article-card img { max-width: 120px; } }
+@media (max-width: 575px) {
+  /* mobile: small square left of the title (height of two title lines), date and summary below */
+  .article-card { display: grid; grid-template-columns: 60px 1fr; grid-template-areas: "img title" "meta meta" "teaser teaser"; column-gap: 14px; row-gap: 6px; align-items: center; }
+  .article-card-text { display: contents; }
+  .article-card img { grid-area: img; width: 60px; height: 60px; max-width: none; }
+  .article-card .article-title { grid-area: title; line-height: 30px; }
+  .article-card .article-meta { grid-area: meta; }
+  .article-card .article-teaser { grid-area: teaser; }
+}
 .article-meta { font-size: 0.85rem; color: #777; }
 .article { font-family: Lato; font-size: 1.05rem; line-height: 1.75; }
 .article h2 { margin-bottom: 4px; color: red; }
