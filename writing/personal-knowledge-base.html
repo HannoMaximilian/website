@@ -69,6 +69,13 @@
         <aside class="deep-dive">
             <p class="deep-dive-label">Deep dive</p>
             <p class="deep-dive-title"><strong>My current Knowledge Base setup</strong></p>
+            <ul class="nav nav-tabs" role="tablist">
+                <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-pages" data-bs-toggle="tab" data-bs-target="#pane-pages" type="button" role="tab" aria-controls="pane-pages" aria-selected="true">Kinds of pages</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="tab-skills" data-bs-toggle="tab" data-bs-target="#pane-skills" type="button" role="tab" aria-controls="pane-skills" aria-selected="false">Skills</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link" id="tab-way" data-bs-toggle="tab" data-bs-target="#pane-way" type="button" role="tab" aria-controls="pane-way" aria-selected="false">Way of working</button></li>
+            </ul>
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="pane-pages" role="tabpanel" aria-labelledby="tab-pages" tabindex="0">
                 <p>I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:</p>
                 <ul>
                     <li><strong>Customer page</strong> &rarr; The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced</li>
@@ -77,6 +84,15 @@
                     <li><strong>Topic page</strong> &rarr; Basically just a smaller side-topic that I watch and sometimes influence</li>
                 </ul>
                 <p>All of the notes are kept concise, and they link to each other. All of the notes also have a section &ldquo;sources&rdquo;, which points to the places where new information can be found (e.g. Google Drive folder with documents, Slack Channels, names of Google Meet cadences where we have note taking enabled). This way, the agent regularly searches for new information proactively. I trigger that proactive search with a skill that I run on most days before closing the laptop. This skill is also the main method I have for searching for contradictions.</p>
+                </div>
+                <div class="tab-pane fade" id="pane-skills" role="tabpanel" aria-labelledby="tab-skills" tabindex="0">
+                    <p><strong>Update knowledge base.</strong> This is the proactive skill mentioned above. It goes through the &ldquo;sources&rdquo; listed in the notes, looks for new information there, asks me questions and points out contradictions. I run it on most days before closing the laptop.</p>
+                </div>
+                <div class="tab-pane fade" id="pane-way" role="tabpanel" aria-labelledby="tab-way" tabindex="0">
+                    <p>I typically have one daily run, towards the end of my work day, in which I let the agent proactively search for new information, ask me questions and point out contradictions.</p>
+                    <p>On top of that, whenever I work on a topic and share new information with the agent, it is also the agent&rsquo;s task to bring that information into the knowledge base.</p>
+                </div>
+            </div>
         </aside>
 
 
@@ -85,17 +101,6 @@
             <li><strong>Hunting contradictions:</strong> Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are &ldquo;important&rdquo;, where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.</li>
             <li><strong>Expanding the knowledge frontier:</strong> Purposefully telling the agent to ask me completely new questions that expand what is known. Here I heavily use a modified version of the grill-me skill from Matt Pocock.</li>
         </ul>
-
-        <div class="figure-pair">
-            <figure>
-                <img src="../img/writing/pkb-contradictions.svg" alt="A fixed red anchor node with verified dark nodes around it; a new hollow node is connected by a red zigzag line that marks a conflict">
-                <figcaption><strong>Hunting contradictions:</strong> a new or changed node that does not fit the verified net shows up as a conflict.</figcaption>
-            </figure>
-            <figure>
-                <img src="../img/writing/pkb-frontier.svg" alt="A dark network at the lower left reaching outward with dashed lines to hollow nodes marked with question marks">
-                <figcaption><strong>Expanding the knowledge frontier:</strong> new questions reach beyond what the net already covers.</figcaption>
-            </figure>
-        </div>
         <p>The exact mechanisms/rituals/times of doing this are surely very individual, so I will not go too deep here into how I include this into my daily habits. In very short: A lot of the &ldquo;progress&rdquo; happens in one bigger dedicated session towards the end of my work day.</p>
 
         <p>If I think about my knowledge base in a &ldquo;visual&rdquo; way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are also forced into a set of categories with dedicated &ldquo;expectations&rdquo; on what information the node of that category should carry, so we have some level of quality guarantee here as well.</p>

@@ -51,6 +51,8 @@ const at = (p, path) => norm(p.url()) === norm(B + path);
   await click('a:text-is("Deutsche Version")'); ok(at(p, 'privacy_de.html'), 'EN -> DE privacy link');
   await go('writing.html'); await click('a.article-card'); ok(at(p, 'writing/personal-knowledge-base.html'), 'writing -> article');
   await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'article page: relative navbar link');
+  await go('writing/personal-knowledge-base.html');
+  for (const [t, pane] of [['Skills', '#pane-skills'], ['Way of working', '#pane-way'], ['Kinds of pages', '#pane-pages']]) { await p.click(`.deep-dive button:text-is("${t}")`); await p.waitForTimeout(400); ok(await p.isVisible(pane), 'deep-dive tab: ' + t); }
   await go('projects/website.html'); await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'projects/ page: relative navbar link');
   await go('projects/website.html'); await click('#footer a:text-is("Datenschutz")'); ok(at(p, 'privacy_de.html'), 'projects/ page: relative footer link');
   await go('projects/technologymap.html');

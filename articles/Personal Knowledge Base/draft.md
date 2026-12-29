@@ -16,7 +16,9 @@ When Andrej Karpathy shared his ["Second Brain"](https://gist.github.com/karpath
 ## How I think about the personal knowledge base today
 Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.
 
-**Deep dive (side box inside this chapter): My current Knowledge Base setup**
+**Deep dive (full-width box with tabs inside this chapter): My current Knowledge Base setup**
+
+*Tab "Kinds of pages":*
 
 I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:
 - **Customer page** -> The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced
@@ -25,6 +27,16 @@ I enforce that all the notes (markdown files) that the agent creates are about o
 - **Topic page** -> Basically just a smaller side-topic that I watch and sometimes influence
 
 All of the notes are kept concise, and they link to each other. All of the notes also have a section "sources", which points to the places where new information can be found (e.g. Google Drive folder with documents, Slack Channels, names of Google Meet cadences where we have note taking enabled). This way, the agent regularly searches for new information proactively. I trigger that proactive search with a skill that I run on most days before closing the laptop. This skill is also the main method I have for searching for contradictions.
+
+*Tab "Skills":*
+
+**Update knowledge base.** This is the proactive skill mentioned above. It goes through the "sources" listed in the notes, looks for new information there, asks me questions and points out contradictions. I run it on most days before closing the laptop.
+
+*Tab "Way of working":*
+
+I typically have one daily run, towards the end of my work day, in which I let the agent proactively search for new information, ask me questions and point out contradictions.
+
+On top of that, whenever I work on a topic and share new information with the agent, it is also the agent's task to bring that information into the knowledge base.
 
 I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:
 - **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.

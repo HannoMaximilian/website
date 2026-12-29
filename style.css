@@ -456,15 +456,12 @@ a:hover {
 .article h4 { margin-top: 34px; }
 .article .side-note { margin: 28px 0; padding: 14px 18px; border-left: 3px solid red; background: #f6f6f6; font-size: 0.97rem; line-height: 1.65; }
 
-/* Deep-dive box: sits on the right side of the text on wide screens, full width on small screens */
-.article .deep-dive { margin: 24px 0; padding: 16px 20px 6px; background: #f1e9da; border-left: 5px solid red; font-size: 0.93rem; line-height: 1.65; }
-.article .deep-dive .deep-dive-label { margin: 0 0 4px; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: red; }
-.article .deep-dive .deep-dive-title { margin: 0 0 10px; font-size: 1.05rem; }
-@media (min-width: 992px) { .article .deep-dive { float: right; width: 46%; margin: 6px -90px 18px 28px; } }
-.article::after { content: ""; display: table; clear: both; }
-
-/* Two small illustrations side by side */
-.article .figure-pair { clear: both; display: flex; flex-wrap: wrap; gap: 20px; margin: 28px 0; }
-.article .figure-pair figure { flex: 1 1 240px; margin: 0; }
-.article .figure-pair img { width: 100%; height: auto; display: block; border: 1px solid #ddd; }
-.article .figure-pair figcaption { margin-top: 8px; font-size: 0.88rem; line-height: 1.5; color: #555; }
+/* Deep-dive box: full width, own background, with tabs (Bootstrap tab plugin, no extra JavaScript) */
+.article .deep-dive { margin: 32px 0; padding: 18px 24px 6px; background: #f1e9da; border-left: 5px solid red; font-size: 0.97rem; line-height: 1.7; }
+.article .deep-dive .deep-dive-label { margin: 0 0 2px; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: red; }
+.article .deep-dive .deep-dive-title { margin: 0 0 14px; font-size: 1.15rem; }
+.article .deep-dive .nav-tabs { border-bottom: 1px solid #d6c9ad; margin-bottom: 16px; flex-wrap: wrap; }
+.article .deep-dive .nav-tabs .nav-link { font-family: Lato; font-size: 0.97rem; color: #555; background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0; padding: 6px 14px; margin-bottom: -1px; }
+.article .deep-dive .nav-tabs .nav-link:hover { color: red; }
+.article .deep-dive .nav-tabs .nav-link.active { color: red; border-bottom-color: red; background: transparent; }
+.article .deep-dive .tab-pane > :last-child { margin-bottom: 14px; }
