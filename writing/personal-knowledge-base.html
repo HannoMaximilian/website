@@ -51,13 +51,13 @@
         <p>All unorganized persons are alike, each organized person is organized in a different way.</p>
 
         <h4>Background</h4>
-        <p>Throughout my career I was always unhappy about a tension between two things. On the one side, I felt a great relief from bringing clarity into fuzzy and messy topics. On the other hand, I never felt as if I could reliably persist the new-won clarity. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Using some sort of note-taking application, in which information could be kept much more &ldquo;pure&rdquo; in easily modifiable text made more sense for daily information keeping. However, writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:</p>
+        <p>Over the years I have noticed a small tension in how I work. I enjoy bringing clarity into fuzzy, messy topics, but I never found a good way to keep that clarity around afterwards. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Using some sort of note-taking application, in which information could be kept much more &ldquo;pure&rdquo; in easily modifiable text made more sense for daily information keeping. However, writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:</p>
         <ul>
             <li>Keeping notes really up to date is a lot of work, it requires time that one needs to block</li>
             <li>Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.</li>
         </ul>
 
-        <p>When Andrej Karpathy shared his &ldquo;Second Brain&rdquo; (<a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener">instructions for your agent on how to build a personal Wiki using Markdown files</a>), this obviously solved both problems:</p>
+        <p>When Andrej Karpathy shared his <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener">&ldquo;Second Brain&rdquo;</a> (instructions for your agent on how to build a personal Wiki using Markdown files), this obviously solved both problems:</p>
         <ul>
             <li>Your agent would do the work of choosing a structure and creating/maintaining notes</li>
             <li>Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this</li>
@@ -66,8 +66,9 @@
         <h4>How I think about the personal knowledge base today</h4>
         <p>Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.</p>
 
-        <aside class="setup-panel">
-            <h4>My current Knowledge Base setup</h4>
+        <aside class="deep-dive">
+            <p class="deep-dive-label">Deep dive</p>
+            <p class="deep-dive-title"><strong>My current Knowledge Base setup</strong></p>
                 <p>I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:</p>
                 <ul>
                     <li><strong>Customer page</strong> &rarr; The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced</li>
@@ -78,11 +79,23 @@
                 <p>All of the notes are kept concise, and they link to each other. All of the notes also have a section &ldquo;sources&rdquo;, which points to the places where new information can be found (e.g. Google Drive folder with documents, Slack Channels, names of Google Meet cadences where we have note taking enabled). This way, the agent regularly searches for new information proactively. I trigger that proactive search with a skill that I run on most days before closing the laptop. This skill is also the main method I have for searching for contradictions.</p>
         </aside>
 
+
         <p>I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old &ldquo;manual&rdquo; Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:</p>
         <ul>
             <li><strong>Hunting contradictions:</strong> Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are &ldquo;important&rdquo;, where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.</li>
             <li><strong>Expanding the knowledge frontier:</strong> Purposefully telling the agent to ask me completely new questions that expand what is known. Here I heavily use a modified version of the grill-me skill from Matt Pocock.</li>
         </ul>
+
+        <div class="figure-pair">
+            <figure>
+                <img src="../img/writing/pkb-contradictions.svg" alt="A fixed red anchor node with verified dark nodes around it; a new hollow node is connected by a red zigzag line that marks a conflict">
+                <figcaption><strong>Hunting contradictions:</strong> a new or changed node that does not fit the verified net shows up as a conflict.</figcaption>
+            </figure>
+            <figure>
+                <img src="../img/writing/pkb-frontier.svg" alt="A dark network at the lower left reaching outward with dashed lines to hollow nodes marked with question marks">
+                <figcaption><strong>Expanding the knowledge frontier:</strong> new questions reach beyond what the net already covers.</figcaption>
+            </figure>
+        </div>
         <p>The exact mechanisms/rituals/times of doing this are surely very individual, so I will not go too deep here into how I include this into my daily habits. In very short: A lot of the &ldquo;progress&rdquo; happens in one bigger dedicated session towards the end of my work day.</p>
 
         <p>If I think about my knowledge base in a &ldquo;visual&rdquo; way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are also forced into a set of categories with dedicated &ldquo;expectations&rdquo; on what information the node of that category should carry, so we have some level of quality guarantee here as well.</p>

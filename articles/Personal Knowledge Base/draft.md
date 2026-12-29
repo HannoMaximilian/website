@@ -5,18 +5,18 @@
 All unorganized persons are alike, each organized person is organized in a different way.
 
 ## Background
-Throughout my career I was always unhappy about a tension between two things. On the one side, I felt a great relief from bringing clarity into fuzzy and messy topics. On the other hand, I never felt as if I could reliably persist the new-won clarity. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Using some sort of note-taking application, in which information could be kept much more "pure" in easily modifiable text made more sense for daily information keeping. However, writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:
+Over the years I have noticed a small tension in how I work. I enjoy bringing clarity into fuzzy, messy topics, but I never found a good way to keep that clarity around afterwards. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Using some sort of note-taking application, in which information could be kept much more "pure" in easily modifiable text made more sense for daily information keeping. However, writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:
 - Keeping notes really up to date is a lot of work, it requires time that one needs to block
 - Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.
 
-When Andrej Karpathy shared his "Second Brain" ([instructions for your agent on how to build a personal Wiki using Markdown files](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)), this obviously solved both problems:
+When Andrej Karpathy shared his ["Second Brain"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (instructions for your agent on how to build a personal Wiki using Markdown files), this obviously solved both problems:
 - Your agent would do the work of choosing a structure and creating/maintaining notes
 - Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this
 
 ## How I think about the personal knowledge base today
 Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.
 
-<details><summary>My current Knowledge Base setup</summary>
+**Deep dive (side box inside this chapter): My current Knowledge Base setup**
 
 I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:
 - **Customer page** -> The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced
@@ -25,7 +25,6 @@ I enforce that all the notes (markdown files) that the agent creates are about o
 - **Topic page** -> Basically just a smaller side-topic that I watch and sometimes influence
 
 All of the notes are kept concise, and they link to each other. All of the notes also have a section "sources", which points to the places where new information can be found (e.g. Google Drive folder with documents, Slack Channels, names of Google Meet cadences where we have note taking enabled). This way, the agent regularly searches for new information proactively. I trigger that proactive search with a skill that I run on most days before closing the laptop. This skill is also the main method I have for searching for contradictions.
-</details>
 
 I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:
 - **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.

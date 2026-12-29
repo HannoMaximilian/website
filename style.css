@@ -456,17 +456,15 @@ a:hover {
 .article h4 { margin-top: 34px; }
 .article .side-note { margin: 28px 0; padding: 14px 18px; border-left: 3px solid red; background: #f6f6f6; font-size: 0.97rem; line-height: 1.65; }
 
-/* Setup panel: visually set apart, sticks out of the text column on wide screens */
-.article .setup-panel { margin: 36px 0; padding: 22px 26px 10px; background: #f1e9da; border-left: 5px solid red; font-size: 0.98rem; line-height: 1.7; }
-.article .setup-panel h4 { margin-top: 0; color: red; font-weight: 400; }
-@media (min-width: 992px) { .article .setup-panel { margin-left: -48px; margin-right: -48px; padding-left: 43px; padding-right: 48px; } }
+/* Deep-dive box: sits on the right side of the text on wide screens, full width on small screens */
+.article .deep-dive { margin: 24px 0; padding: 16px 20px 6px; background: #f1e9da; border-left: 5px solid red; font-size: 0.93rem; line-height: 1.65; }
+.article .deep-dive .deep-dive-label { margin: 0 0 4px; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: red; }
+.article .deep-dive .deep-dive-title { margin: 0 0 10px; font-size: 1.05rem; }
+@media (min-width: 992px) { .article .deep-dive { float: right; width: 46%; margin: 6px -90px 18px 28px; } }
+.article::after { content: ""; display: table; clear: both; }
 
-/* Version 2 layout */
-.article-v2 { line-height: 1.8; }
-.article-v2 .standfirst { font-size: 1.45rem; line-height: 1.45; font-style: italic; color: #444; margin: 26px 0 8px; }
-.article-v2 h3 { font-size: 1.4rem; font-weight: 400; margin-top: 56px; margin-bottom: 14px; }
-.article-v2 h3::before { content: ""; display: block; width: 36px; height: 3px; background: red; margin-bottom: 14px; }
-.article-v2 ul { padding-left: 1.2rem; }
-.article-v2 li { margin-bottom: 8px; }
-.article-v2 .setup-panel h3 { margin-top: 0; font-size: 1.25rem; color: red; }
-.article-v2 .setup-panel h3::before { display: none; }
+/* Two small illustrations side by side */
+.article .figure-pair { clear: both; display: flex; flex-wrap: wrap; gap: 20px; margin: 28px 0; }
+.article .figure-pair figure { flex: 1 1 240px; margin: 0; }
+.article .figure-pair img { width: 100%; height: auto; display: block; border: 1px solid #ddd; }
+.article .figure-pair figcaption { margin-top: 8px; font-size: 0.88rem; line-height: 1.5; color: #555; }

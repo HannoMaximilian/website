@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 const B = (process.argv[2] || 'http://127.0.0.1:8765/').replace(/\/?$/, '/');
 const norm = u => u.replace(/\.html$/, '').replace(/\/$/, '');
 const pages = ['index.html', 'aboutme.html', 'photography.html', 'china.html', 'ethiopia.html', 'iran.html',
-  'pakistan.html', 'writing.html', 'writing/personal-knowledge-base.html', 'writing/personal-knowledge-base-v2.html', 'projects/investment_insight.html', 'projects/technologymap.html',
+  'pakistan.html', 'writing.html', 'writing/personal-knowledge-base.html', 'projects/investment_insight.html', 'projects/technologymap.html',
   'projects/website.html', 'privacy_en.html', 'privacy_de.html'];
 const fails = [];
 const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails.push(m); };
