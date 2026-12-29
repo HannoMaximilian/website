@@ -50,7 +50,8 @@
 
         <p>All unorganized persons are alike, each organized person is organized in a different way.</p>
 
-        <p>Throughout my career I was always unhappy about a tension between two things. On the one side, I felt a great relief from bringing clarity into fuzzy and messy topics. On the other hand, I never felt as if I could reliably persist the new-won clarity. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:</p>
+        <h4>Background</h4>
+        <p>Throughout my career I was always unhappy about a tension between two things. On the one side, I felt a great relief from bringing clarity into fuzzy and messy topics. On the other hand, I never felt as if I could reliably persist the new-won clarity. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Using some sort of note-taking application, in which information could be kept much more &ldquo;pure&rdquo; in easily modifiable text made more sense for daily information keeping. However, writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:</p>
         <ul>
             <li>Keeping notes really up to date is a lot of work, it requires time that one needs to block</li>
             <li>Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.</li>
@@ -62,39 +63,44 @@
             <li>Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this</li>
         </ul>
 
+        <h4>How I think about the personal knowledge base today</h4>
         <p>Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.</p>
 
         <details class="expandable">
             <summary>My current Knowledge Base setup</summary>
             <div class="expandable-body">
-                <p><em>(Placeholder text, made up to preview the expandable section.)</em></p>
-                <p>My vault lives in a single folder of Markdown files that I open with Obsidian. The agent reads and writes the same files, so there is no separate &ldquo;agent memory&rdquo;: what I can see is exactly what it knows.</p>
+                <p>I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:</p>
                 <ul>
-                    <li><strong>Inbox:</strong> raw material goes in first, such as meeting transcripts and quick thoughts. Nothing in the inbox counts as knowledge yet.</li>
-                    <li><strong>Notes:</strong> the agent turns inbox material into short notes and links them to related ones.</li>
-                    <li><strong>Anchors:</strong> a small set of notes that I declare as fixed. The agent never changes them without asking me.</li>
-                    <li><strong>Rules:</strong> one file that describes how things are named, linked and checked. It is messy and still growing.</li>
+                    <li><strong>Customer page</strong> &rarr; The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced</li>
+                    <li><strong>Person page</strong> &rarr; Short note on people I work with, mostly referencing the initiatives and topics they work on</li>
+                    <li><strong>Initiative page</strong> &rarr; A bigger &ldquo;thing&rdquo; or project that I am jointly working with the customer on. Something that is connected to the engagement I am responsible for</li>
+                    <li><strong>Topic page</strong> &rarr; Basically just a smaller side-topic that I watch and sometimes influence</li>
                 </ul>
-                <p>Every change the agent makes shows up as a diff that I review before it becomes part of the vault.</p>
+                <p>All of the notes are kept concise, and they link to each other. All of the notes also have a section &ldquo;sources&rdquo;, which points to the places where new information can be found (e.g. Google Drive folder with documents, Slack Channels, names of Google Meet cadences where we have note taking enabled). This way, the agent regularly searches for new information proactively. I trigger that proactive search with a skill that I run on most days before closing the laptop. This skill is also the main method I have for searching for contradictions.</p>
             </div>
         </details>
 
         <p>I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old &ldquo;manual&rdquo; Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:</p>
         <ul>
-            <li><strong>Hunting contradictions:</strong> Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are &ldquo;important&rdquo;, where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision.</li>
+            <li><strong>Hunting contradictions:</strong> Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are &ldquo;important&rdquo;, where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.</li>
             <li><strong>Expanding the knowledge frontier:</strong> Purposefully telling the agent to ask me completely new questions that expand what is known. Here I heavily use a modified version of the grill-me skill from Matt Pocock.</li>
         </ul>
         <p>The exact mechanisms/rituals/times of doing this are surely very individual, so I will not go too deep here into how I include this into my daily habits. In very short: A lot of the &ldquo;progress&rdquo; happens in one bigger dedicated session towards the end of my work day.</p>
 
-        <p>If I think about my knowledge base in a &ldquo;visual&rdquo; way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are forced into a set of categories with dedicated &ldquo;expectations&rdquo; on what information the node of that category should carry, so we have some level of quality guarantee here as well.</p>
+        <p>If I think about my knowledge base in a &ldquo;visual&rdquo; way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are also forced into a set of categories with dedicated &ldquo;expectations&rdquo; on what information the node of that category should carry, so we have some level of quality guarantee here as well.</p>
 
-        <p>Apart from the personal &ldquo;Second Brain&rdquo;, most people also can leverage a sort of &ldquo;Company Brain&rdquo;. At Databricks, we are blessed to be able to use our own product, Unity Ontology in combination with Genie One. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some &ldquo;deterministic/fixed/governed&rdquo; (Genie Pages, Snippets), some &ldquo;automatic/derived/ungoverned&rdquo;.</p>
+        <h4>How my agents work with the knowledge base</h4>
+        <p>The root directory of my Knowledge Base is the starting point of all my agent sessions. When I start a new agent, it automatically reads the instructions in that root directory and understands that a lot of the information required for the task it is about to receive can be derived from this knowledge base. In my initial message to the agent, I typically start with &ldquo;Look into the knowledge base to build the initial context&rdquo;. With the maturity of the knowledge base that I have today, this is often enough to make an agent very educated about the topic it should support me with.</p>
+        <p>Throughout a task, the agent is typically gathering new information, either because I share it directly with my agent, or because the agent finds that new information somewhere else. I therefore end all of my sessions with a standard skill that forces the agent to write all of the new information back into the knowledge base.</p>
 
-        <p>Over the next weeks/months integrate my personal knowledge base with the company brain. Thinking about the task literally &ldquo;graphically&rdquo;, it seems obvious that I need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology</p>
+        <h4>What I want to do next</h4>
+        <p>Apart from the personal &ldquo;Second Brain&rdquo;, most people also can leverage a sort of &ldquo;Company Brain&rdquo;. At Databricks, we are blessed to be able to use our own product, Unity Ontology in combination with Genie One. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some &ldquo;deterministic/fixed/governed&rdquo; (Genie Pages, Metric Views), some &ldquo;automatic/derived/ungoverned&rdquo; (learned knowledge snippets).</p>
+        <p>Over the next weeks/months I plan to better integrate my personal knowledge base with the company brain. Thinking about the task literally &ldquo;graphically&rdquo;, it seems obvious that I would need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology. My current idea would be to have two different kinds of connections:</p>
         <ul>
             <li><strong>Deterministic:</strong> referencing pages/snippets</li>
             <li><strong>Loosely:</strong> declaring only the connecting point from my end, and trusting Genie One to make the connection dynamically</li>
         </ul>
+        <p>Ideally, I will then try to keep my personal knowledge base as small as possible and only keep information that nobody besides me cares about, or information that only I should keep.</p>
 </div>
 </div>
 </div>
