@@ -1,0 +1,74 @@
+# Thoughts on the personal knowledge base
+
+*ORIGINAL DRAFT - the text as Hanno wrote and edited it himself, before any wording changes by Claude. Kept as a reference; do not edit. It contains Hanno's own typos (e.g. "fuflilled") and the three future thoughts in his original wording. It does include the small typo fixes from earlier rounds ("und" -> "and", "extension" -> "extending", "expending" -> "expanding", "wright" -> "right", "were" -> "where"). The working text is `draft.md`.*
+
+
+
+The faintest ink is better than the best memory
+## Background
+My favorite part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, came always easy to me, I failed for years to build a knowledge base system that fuflilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:
+- Keeping notes really up to date is a lot of work, it requires time that one needs to block
+- Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.
+
+When Andrej Karpathy shared his ["Second Brain"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (instructions for your agent on how to build a personal Wiki using Markdown files), this obviously solved both problems:
+- Your agent would do the work of choosing a structure and creating/maintaining notes
+- Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this
+
+## How I think about the personal knowledge base today
+Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.
+
+**Deep dive (full-width box with tabs inside this chapter): My current Knowledge Base setup**
+
+*Tab "Kinds of pages":*
+
+I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:
+- **Customer page** -> The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced
+- **Person page** -> Short note on people I work with, mostly referencing the initiatives and topics they work on
+- **Initiative page** -> A bigger "thing" or project that I am jointly working with the customer on. Something that is connected to the engagement I am responsible for
+- **Topic page** -> Basically just a smaller side-topic that I watch and sometimes influence
+
+All of the notes are kept concise, and they link to each other. All of the notes also have a section "sources", which points to the places where new information can be found (e.g. Google Drive folder with documents, Slack Channels, names of Google Meet cadences where we have note taking enabled). This way, the agent regularly searches for new information proactively. I trigger that proactive search with a skill that I run on most days before closing the laptop. This skill is also the main method I have for searching for contradictions.
+
+*Tab "Skills":*
+
+**Update knowledge base.** This is the proactive skill mentioned above. It goes through the "sources" listed in the notes, looks for new information there, asks me questions and points out contradictions. I run it on most days before closing the laptop.
+
+*Tab "Way of working":*
+
+I typically have one daily run, towards the end of my work day, in which I let the agent proactively search for new information, ask me questions and point out contradictions.
+
+On top of that, whenever I work on a topic and share new information with the agent, it is also the agent's task to bring that information into the knowledge base.
+
+I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:
+- **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.
+- **Expanding the knowledge frontier:** Purposefully telling the agent to ask me completely new questions that expand what is known. Here I heavily use a modified version of the grill-me skill from Matt Pocock.
+
+The exact mechanisms/rituals/times of doing this are surely very individual, so I will not go too deep here into how I include this into my daily habits. In very short: A lot of the "progress" happens in one bigger dedicated session towards the end of my work day.
+
+If I think about my knowledge base in a "visual" way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are also forced into a set of categories with dedicated "expectations" on what information the node of that category should carry, so we have some level of quality guarantee here as well.
+
+## How my agents work with the knowledge base
+The root directory of my Knowledge Base is the starting point of all my agent sessions. When I start a new agent, it automatically reads the instructions in that root directory and understands that a lot of the information required for the task it is about to receive can be derived from this knowledge base. In my initial message to the agent, I typically start with "Look into the knowledge base to build the initial context". With the maturity of the knowledge base that I have today, this is often enough to make an agent very educated about the topic it should support me with.
+
+Throughout a task, the agent is typically gathering new information, either because I share it directly with my agent, or because the agent finds that new information somewhere else. I therefore end all of my sessions with a standard skill that forces the agent to write all of the new information back into the knowledge base.
+
+## What I want to do next
+Apart from the personal "Second Brain", most people also can leverage a sort of "Company Brain". At Databricks, we are blessed to be able to use our own product, Unity Ontology in combination with Genie One. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Genie Pages, Metric Views), some "automatic/derived/ungoverned" (learned knowledge snippets).
+
+Over the next weeks/months I plan to better integrate my personal knowledge base with the company brain. Thinking about the task literally "graphically", it seems obvious that I would need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology. My current idea would be to have two different kinds of connections:
+- **Deterministic:** referencing specific things, like pages
+- **Loosely:** declaring only the connecting point from my end, and trusting Genie One to make the connection dynamically (and if it makes a very strong one, have the agent convert it to a deterministic one)
+
+Ideally, I will then try to keep my personal knowledge base as small as possible and only keep information that nobody besides me cares about, or information that only I should keep.
+
+
+## Thoughts about the future of personal knowledge management
+Based on where we currently are with this topic, I assume the following things be true about the future:
+**Personal knowledge will decrease**
+I assume that there will be much less of these personal "Second Brain" knowledge bases, and a much bigger "Company Brain". The governance in these company brains will be so good and so granular, that your solely personal pieces of information will only be available to you, and to the agents that operate under your credentials. People will not do the effort of building their own "Second Brain", because the "Company Brain" will be much more frictionless and automatic.
+
+**Everything will be transcribed**
+I assume that at some point, having a meeting that is not transcribed and not added to the company brain will appear as useless. Everything will be transcribed and processed automatically, without employees having to set things up accordingly.
+
+**An advanced Company Brain will lead to job redundancies**
+I imagine that once a Company Brain is mature, and it has deep access to data that describes the actions that employees are taking in their daily work, it will become very easy to reduce the headcount of each role. Agents will be able to pick up a much bigger part of the work required in each job, given that they now not only can understand what happens in the technical systems it has access to, but also the way that decisions get made.

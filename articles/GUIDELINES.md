@@ -26,7 +26,8 @@ articles/
   GUIDELINES.md              this file
   <Article Title>/
     outline.md               storyline, points to include, open questions (working notes)
-    draft.md                 the text in progress (the author's voice)
+    original_draft.md        the text exactly as the author wrote it (reference, never edited by Claude)
+    draft.md                 the working text (wording adjusted by Claude based on the author's feedback)
     sources.md               references with links and what was taken from each
     linkedin.md              the LinkedIn post text that links to the article
     (images, e.g. figures)   only web-sized files
