@@ -30,7 +30,7 @@ December 2026. The owner writes all texts himself - do not invent or "improve" c
   and logged in, but the site no longer depends on Azure.
 
 ## Conventions and decisions (and why)
-- **No third-party requests, ever.** Bootstrap and Lato are self-hosted in `vendor/` (Bootstrap 5.3.9, Lato under OFL;
+- **No third-party requests, ever.** Bootstrap and Lato (weights 400 and 700) are self-hosted in `vendor/` (Bootstrap 5.3.9, Lato under OFL;
   licences are included). No CDN, Google Fonts, jQuery or Font Awesome. Reason: GDPR (loading Google Fonts/CDNs
   leaks visitor IPs) and the privacy notice promises exactly this. If you add anything external, update the privacy notices.
 - **No Impressum, deliberately.** It is a purely private, non-commercial site; the owner decided to drop the Impressum

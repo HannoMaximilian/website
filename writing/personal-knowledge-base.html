@@ -51,26 +51,26 @@
         <p>The faintest ink is better than the best memory</p>
 
         <h4>Background</h4>
-        <p>My favorite part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, always came easy to me, I failed for years to build a knowledge base system that fulfilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:</p>
+        <p>A big part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, is easy, I failed for years to build a knowledge base system that fulfilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:</p>
         <ul>
             <li>Keeping notes really up to date is a lot of work, it requires time that one needs to block</li>
             <li>Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.</li>
         </ul>
 
-        <p>When Andrej Karpathy shared his <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener">&ldquo;Second Brain&rdquo;</a> (instructions for your agent on how to build a personal Wiki using Markdown files), this obviously solved both problems:</p>
+        <p>When Andrej Karpathy shared his <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" target="_blank" rel="noopener">&ldquo;Second Brain&rdquo;</a> (instructions for your agent on how to build a personal Wiki using Markdown files), this seemed super interesting and promising to me, because it seemed to solve both problems that I had before and that kept me from having a good working system:</p>
         <ul>
             <li>Your agent would do the work of choosing a structure and creating/maintaining notes</li>
             <li>Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this</li>
         </ul>
 
-        <h4>How I think about the personal knowledge base today</h4>
-        <p>Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.</p>
+        <h4>Building my own personal knowledge base</h4>
+        <p>I used Karpathy&rsquo;s markdown file as my starting point. But I soon realized that I needed certain changes for the system to work better for me: my own structure, my own adapted skills, and general adjustments for my way of working. I spent a lot of time adjusting and extending it, and my own knowledge base has become the center of my work.</p>
 
         <aside class="deep-dive">
             <p class="deep-dive-label">Deep dive</p>
             <p class="deep-dive-title"><strong>My current Knowledge Base setup</strong></p>
             <ul class="nav nav-tabs" role="tablist">
-                <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-pages" data-bs-toggle="tab" data-bs-target="#pane-pages" type="button" role="tab" aria-controls="pane-pages" aria-selected="true">Kinds of pages</button></li>
+                <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-pages" data-bs-toggle="tab" data-bs-target="#pane-pages" type="button" role="tab" aria-controls="pane-pages" aria-selected="true">Structure</button></li>
                 <li class="nav-item" role="presentation"><button class="nav-link" id="tab-skills" data-bs-toggle="tab" data-bs-target="#pane-skills" type="button" role="tab" aria-controls="pane-skills" aria-selected="false">Skills</button></li>
                 <li class="nav-item" role="presentation"><button class="nav-link" id="tab-way" data-bs-toggle="tab" data-bs-target="#pane-way" type="button" role="tab" aria-controls="pane-way" aria-selected="false">Way of working</button></li>
             </ul>
@@ -87,6 +87,8 @@
                 </div>
                 <div class="tab-pane fade" id="pane-skills" role="tabpanel" aria-labelledby="tab-skills" tabindex="0">
                     <p><strong>Update knowledge base.</strong> This is the proactive skill mentioned above. It goes through the &ldquo;sources&rdquo; listed in the notes, looks for new information there, asks me questions and points out contradictions. I run it on most days before closing the laptop.</p>
+                    <p><strong>Process transcripts.</strong> When a meeting transcript is available, a sub agent creates a summary of the meeting. It also looks at the existing knowledge base and surfaces to the orchestrating agent all the conflicts and open questions that the new information would now cause. The skill then forces me to provide solutions to the conflicts and answers to the open questions.</p>
+                    <p><strong>Question me.</strong> A derived version of the grill-me skill from Matt Pocock, in which I am asked about certain things. I use it often when I do some work related to a given customer, initiative or topic, so this knowledge gets built while I need it.</p>
                 </div>
                 <div class="tab-pane fade" id="pane-way" role="tabpanel" aria-labelledby="tab-way" tabindex="0">
                     <p>I typically have one daily run, towards the end of my work day, in which I let the agent proactively search for new information, ask me questions and point out contradictions.</p>

@@ -1,25 +1,25 @@
 # Thoughts on the personal knowledge base
 
-*Text as provided by Hanno (small typo fixes only: "und" -> "and", "fuflilled" -> "fulfilled", "came always easy" -> "always came easy", "things be true" -> "things to be true", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right", "were" -> "where", "that would I need" -> "that I would need"; the unclear "in which kind of ensure" is left as written). Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
+*Text as provided by Hanno (wording adjusted after his spoken feedback of 2026-12-31) (small typo fixes only: "und" -> "and", "fuflilled" -> "fulfilled", "things be true" -> "things to be true", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right", "were" -> "where", "that would I need" -> "that I would need"; the unclear "in which kind of ensure" is left as written). Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
 
 
 
 The faintest ink is better than the best memory
 ## Background
-My favorite part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, always came easy to me, I failed for years to build a knowledge base system that fulfilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:
+A big part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, is easy, I failed for years to build a knowledge base system that fulfilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:
 - Keeping notes really up to date is a lot of work, it requires time that one needs to block
 - Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.
 
-When Andrej Karpathy shared his ["Second Brain"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (instructions for your agent on how to build a personal Wiki using Markdown files), this obviously solved both problems:
+When Andrej Karpathy shared his ["Second Brain"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (instructions for your agent on how to build a personal Wiki using Markdown files), this seemed super interesting and promising to me, because it seemed to solve both problems that I had before and that kept me from having a good working system:
 - Your agent would do the work of choosing a structure and creating/maintaining notes
 - Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this
 
-## How I think about the personal knowledge base today
-Since I started using this idea a few weeks after Karpathy published it, I spent a lot of time adjusting and extending the functionality to best help me in my way of working, and my own knowledge base has become the center of my work.
+## Building my own personal knowledge base
+I used Karpathy's markdown file as my starting point. But I soon realized that I needed certain changes for the system to work better for me: my own structure, my own adapted skills, and general adjustments for my way of working. I spent a lot of time adjusting and extending it, and my own knowledge base has become the center of my work.
 
 **Deep dive (full-width box with tabs inside this chapter): My current Knowledge Base setup**
 
-*Tab "Kinds of pages":*
+*Tab "Structure":*
 
 I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:
 - **Customer page** -> The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced
@@ -32,6 +32,10 @@ All of the notes are kept concise, and they link to each other. All of the notes
 *Tab "Skills":*
 
 **Update knowledge base.** This is the proactive skill mentioned above. It goes through the "sources" listed in the notes, looks for new information there, asks me questions and points out contradictions. I run it on most days before closing the laptop.
+
+**Process transcripts.** When a meeting transcript is available, a sub agent creates a summary of the meeting. It also looks at the existing knowledge base and surfaces to the orchestrating agent all the conflicts and open questions that the new information would now cause. The skill then forces me to provide solutions to the conflicts and answers to the open questions.
+
+**Question me.** A derived version of the grill-me skill from Matt Pocock, in which I am asked about certain things. I use it often when I do some work related to a given customer, initiative or topic, so this knowledge gets built while I need it.
 
 *Tab "Way of working":*
 
