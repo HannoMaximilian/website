@@ -69,7 +69,7 @@ I assume that there will be fewer of these personal "Second Brain" knowledge bas
 
 I don't think it disappears entirely, though. A company brain only knows what happens in its systems, and some things, like half-formed thoughts or notes that should stay with me when I change jobs, I will probably still want to keep myself.
 
-**Everything will be transcribed**
+### Everything will be transcribed
 I assume that at some point, having a meeting that is not transcribed and not added to the company brain will appear as useless. Everything will be transcribed and processed automatically, without employees having to set things up accordingly.
 
 ### An advanced Company Brain could lead to job redundancies
