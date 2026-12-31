@@ -1,11 +1,12 @@
 # Thoughts on the personal knowledge base
 
-*Text as provided by Hanno (small typo fixes only: "und" -> "and", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right", "were" -> "where", "that would I need" -> "that I would need"; the unclear "in which kind of ensure" is left as written). Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
+*Text as provided by Hanno (small typo fixes only: "und" -> "and", "fuflilled" -> "fulfilled", "came always easy" -> "always came easy", "things be true" -> "things to be true", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right", "were" -> "where", "that would I need" -> "that I would need"; the unclear "in which kind of ensure" is left as written). Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
 
-All unorganized persons are alike, each organized person is organized in a different way.
 
+
+The faintest ink is better than the best memory
 ## Background
-Over the years I have noticed a small tension in how I work. I enjoy bringing clarity into fuzzy, messy topics, but I never found a good way to keep that clarity around afterwards. Creating the slide that perfectly expressed relationships between things or ideas is temporarily great and it helps to have discussions that lead to a shared understanding, but they are a lot of work to build, and a lot of work to maintain. Using some sort of note-taking application, in which information could be kept much more "pure" in easily modifiable text made more sense for daily information keeping. However, writing down information into an Obsidian vault or some other note-taking tool is generally easy, but being thorough and disciplined was always hard:
+My favorite part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, always came easy to me, I failed for years to build a knowledge base system that fulfilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:
 - Keeping notes really up to date is a lot of work, it requires time that one needs to block
 - Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.
 
@@ -55,7 +56,19 @@ Throughout a task, the agent is typically gathering new information, either beca
 Apart from the personal "Second Brain", most people also can leverage a sort of "Company Brain". At Databricks, we are blessed to be able to use our own product, Unity Ontology in combination with Genie One. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Genie Pages, Metric Views), some "automatic/derived/ungoverned" (learned knowledge snippets).
 
 Over the next weeks/months I plan to better integrate my personal knowledge base with the company brain. Thinking about the task literally "graphically", it seems obvious that I would need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology. My current idea would be to have two different kinds of connections:
-- **Deterministic:** referencing pages/snippets
-- **Loosely:** declaring only the connecting point from my end, and trusting Genie One to make the connection dynamically
+- **Deterministic:** referencing specific things, like pages
+- **Loosely:** declaring only the connecting point from my end, and trusting Genie One to make the connection dynamically (and if it makes a very strong one, have the agent convert it to a deterministic one)
 
 Ideally, I will then try to keep my personal knowledge base as small as possible and only keep information that nobody besides me cares about, or information that only I should keep.
+
+
+## Thoughts about the future of personal knowledge management
+Based on where we currently are with this topic, I assume the following things to be true about the future:
+**Personal knowledge will decrease**
+I assume that there will be much less of these personal "Second Brain" knowledge bases, and a much bigger "Company Brain". The governance in these company brains will be so good and so granular, that your solely personal pieces of information will only be available to you, and to the agents that operate under your credentials. People will not do the effort of building their own "Second Brain", because the "Company Brain" will be much more frictionless and automatic.
+
+**Everything will be transcribed**
+I assume that at some point, having a meeting that is not transcribed and not added to the company brain will appear as useless. Everything will be transcribed and processed automatically, without employees having to set things up accordingly.
+
+**An advanced Company Brain will lead to job redundancies**
+I imagine that once a Company Brain is mature, and it has deep access to data that describes the actions that employees are taking in their daily work, it will become very easy to reduce the headcount of each role. Agents will be able to pick up a much bigger part of the work required in each job, given that they now not only can understand what happens in the technical systems it has access to, but also the way that decisions get made.

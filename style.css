@@ -454,6 +454,7 @@ a:hover {
 .article { font-family: Lato; font-size: 1.05rem; line-height: 1.75; }
 .article h2 { margin-bottom: 4px; color: red; }
 .article h4 { margin-top: 34px; }
+.article h5 { margin-top: 26px; font-size: 1.1rem; font-weight: 400; color: red; }
 .article .side-note { margin: 28px 0; padding: 14px 18px; border-left: 3px solid red; background: #f6f6f6; font-size: 0.97rem; line-height: 1.65; }
 
 /* Deep-dive box: full width, own background, with tabs (Bootstrap tab plugin, no extra JavaScript) */
