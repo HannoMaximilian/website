@@ -64,11 +64,25 @@ Ideally, I will then try to keep my personal knowledge base as small as possible
 
 ## Thoughts about the future of personal knowledge management
 Based on where we currently are with this topic, I assume the following things to be true about the future:
-**Personal knowledge will decrease**
-I assume that there will be much less of these personal "Second Brain" knowledge bases, and a much bigger "Company Brain". The governance in these company brains will be so good and so granular, that your solely personal pieces of information will only be available to you, and to the agents that operate under your credentials. People will not do the effort of building their own "Second Brain", because the "Company Brain" will be much more frictionless and automatic.
+### Personal knowledge will shrink
+I assume that there will be fewer of these personal "Second Brain" knowledge bases, and a much bigger "Company Brain". If the governance in company brains becomes good and granular enough, your purely personal pieces of information could stay available only to you, and to the agents that operate under your credentials. Then fewer people will make the effort of building their own "Second Brain", because the "Company Brain" will be more frictionless and automatic.
+
+I don't think it disappears entirely, though. A company brain only knows what happens in its systems, and some things, like half-formed thoughts or notes that should stay with me when I change jobs, I will probably still want to keep myself.
 
 **Everything will be transcribed**
 I assume that at some point, having a meeting that is not transcribed and not added to the company brain will appear as useless. Everything will be transcribed and processed automatically, without employees having to set things up accordingly.
+
+### An advanced Company Brain could lead to job redundancies
+I could imagine that once a Company Brain is mature, and it has deep access to data that describes the actions employees take in their daily work, it will become much easier to do the same work with fewer people. Agents could pick up a bigger part of the work in each role, because they would then understand not only what happens in the technical systems they have access to, but also how decisions get made.
+
+I am not sure this is what will happen. A lot depends on whether companies use that capacity to do more instead of to cut, and on how much of the tacit knowledge, judgement and accountability can be captured at all.
+
+---
+
+## Original versions (kept so they can be restored; not on the page)
+
+**Personal knowledge will decrease**
+I assume that there will be much less of these personal "Second Brain" knowledge bases, and a much bigger "Company Brain". The governance in these company brains will be so good and so granular, that your solely personal pieces of information will only be available to you, and to the agents that operate under your credentials. People will not do the effort of building their own "Second Brain", because the "Company Brain" will be much more frictionless and automatic.
 
 **An advanced Company Brain will lead to job redundancies**
 I imagine that once a Company Brain is mature, and it has deep access to data that describes the actions that employees are taking in their daily work, it will become very easy to reduce the headcount of each role. Agents will be able to pick up a much bigger part of the work required in each job, given that they now not only can understand what happens in the technical systems it has access to, but also the way that decisions get made.
