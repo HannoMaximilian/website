@@ -41,19 +41,13 @@ All of the notes are kept concise, and they link to each other. All of the notes
 
 **Close session.** Whenever my agent works on something, it gets new information in its interaction with me. When the task is done, I call this skill to write the new information from the context back into the knowledge base.
 
-*Tab "Way of working":*
-
 Knowledge gets into my knowledge base in two ways, and I like to keep the distinction clear.
 
-**By working on the knowledge base itself.** I typically have one daily run, towards the end of my work day, in which I let the agent proactively search for new information, ask me questions and point out contradictions. Here I am building knowledge proactively.
-
-**By working on topics.** This is a big part of how the knowledge base is built. Whenever I work on a topic with an agent, it picks up new information in its interaction with me. When the task is done, I call the Close session skill, which makes sure that all of the new information gets written back into the knowledge base.
-
-I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:
+**By working on the knowledge base itself.** I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. Here I am building knowledge proactively, and this happens basically in two different ways:
 - **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.
 - **Expanding the knowledge frontier:** Purposefully telling the agent to ask me completely new questions that expand what is known. Here I heavily use a modified version of the grill-me skill from Matt Pocock.
 
-The exact mechanisms/rituals/times of doing this are surely very individual, so I will not go too deep here into how I include this into my daily habits. In very short: A lot of the "progress" happens in one bigger dedicated session towards the end of my work day.
+**By working on topics.** This is a big part of how the knowledge base is built. Whenever I work on a topic with an agent, it picks up new information in its interaction with me. When the task is done, I call the Close session skill, which makes sure that all of the new information gets written back into the knowledge base.
 
 If I think about my knowledge base in a "visual" way, I see the typical graph of an Obsidian Vault, in which kind of ensure that very important nodes of the net are in the exact right place. And that there then is my agent, adding nodes and editing nodes. All of those agent-modified nodes are still forced into roughly the correct place, since friction-full connections to all the good, verified nodes are uncovered as conflicts. All the automatically added nodes are also forced into a set of categories with dedicated "expectations" on what information the node of that category should carry, so we have some level of quality guarantee here as well.
 
