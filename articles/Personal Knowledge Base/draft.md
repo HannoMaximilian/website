@@ -59,10 +59,10 @@ The root directory of my Knowledge Base is the starting point of all my agent se
 Throughout a task, the agent is typically gathering new information, either because I share it directly with my agent, or because the agent finds that new information somewhere else. I therefore end all of my sessions with a standard skill that forces the agent to write all of the new information back into the knowledge base.
 
 ## What I want to do next
-Apart from the personal "Second Brain", most people also can leverage a sort of "Company Brain". At Databricks, we are blessed to be able to use our own product, Unity Ontology in combination with Genie One. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Genie Pages, Metric Views), some "automatic/derived/ungoverned" (learned knowledge snippets).
+Apart from the personal "Second Brain", most people also can leverage a sort of "Company Brain". At Databricks, we are blessed to be able to use our own products, Genie One running on top of Unity Ontology. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Pages, Metric Views), some "automatic/derived/uncurated" (learned knowledge snippets).
 
 Over the next weeks/months I plan to better integrate my personal knowledge base with the company brain. Thinking about the task literally "graphically", it seems obvious that I would need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology. My current idea would be to have two different kinds of connections:
-- **Deterministic:** referencing specific things, like pages
+- **Deterministic:** referencing specific things, like Pages
 - **Loosely:** declaring only the connecting point from my end, and trusting Genie One to make the connection dynamically (and if it makes a very strong one, have the agent convert it to a deterministic one)
 
 Ideally, I will then try to keep my personal knowledge base as small as possible and only keep information that nobody besides me cares about, or information that only I should keep.
