@@ -78,6 +78,10 @@ I don't think it disappears entirely, though. A company brain only knows what ha
 ### Everything will be transcribed
 I assume that at some point, having a meeting that is not transcribed and not added to the company brain will appear as useless. Everything will be transcribed and processed automatically, without employees having to set things up accordingly.
 
+### Contradictions will get owners
+
+I believe that going forward, people within the organization will be responsible for resolving, and even for avoiding, contradictions. In a big Company Brain, this will potentially be done by making certain people responsible for certain curated nodes (e.g. Pages), who will be continuously alerted whenever there are unclarities or contradictions in the knowledge base. This could finally put an end to the deeply contradicting documentation that can often be found in a typical Confluence space.
+
 ### An advanced Company Brain could have an effect on job redundancies
 I could imagine that once a Company Brain is mature, and it has deep access to data that describes the actions employees take in their daily work, it will become much easier to do the same work with fewer people. Agents could pick up a bigger part of the work in each role, because they would then understand not only what happens in the technical systems they have access to, but also how decisions get made.
 
