@@ -43,7 +43,16 @@
   var title = root.querySelector('.ag2-detail-title');
   var body = root.querySelector('.ag2-detail-body');
   var detail = root.querySelector('.ag2-detail');
+  var closeBtn = root.querySelector('.ag2-detail-close');
   var items = root.querySelectorAll('.ag2-item');
+  var current = null;
+
+  function close() {
+    items.forEach(function (o) { o.classList.remove('active'); o.setAttribute('aria-pressed', 'false'); });
+    detail.hidden = true;
+    detail.classList.remove('ag2-detail-open');
+    current = null;
+  }
 
   function render(d) {
     title.textContent = d.title;
@@ -77,8 +86,10 @@
 
   items.forEach(function (n) {
     n.addEventListener('click', function () {
-      var d = info[n.getAttribute('data-id')];
+      var id = n.getAttribute('data-id');
+      var d = info[id];
       if (!d) return;
+      if (current === n) { close(); return; }
       items.forEach(function (o) {
         o.classList.remove('active');
         o.setAttribute('aria-pressed', 'false');
@@ -86,7 +97,24 @@
       n.classList.add('active');
       n.setAttribute('aria-pressed', 'true');
       render(d);
-      if (detail) detail.classList.add('ag2-detail-filled');
+      detail.hidden = false;
+      // allow the browser to apply "hidden=false" before the open transition
+      requestAnimationFrame(function () { detail.classList.add('ag2-detail-open'); });
+      current = n;
     });
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', function () {
+    var active = current;
+    close();
+    if (active) active.focus();
+  });
+
+  root.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && current) {
+      var active = current;
+      close();
+      active.focus();
+    }
   });
 })();
