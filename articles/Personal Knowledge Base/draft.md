@@ -85,7 +85,7 @@ I believe that going forward, ensuring that the Company Brain is free of contrad
 ### An advanced Company Brain could have an effect on job redundancies
 I could imagine that once a Company Brain is mature, and it has deep access to data that describes the actions employees take in their daily work, it will become much easier to do the same work with fewer people. Agents could pick up a bigger part of the work in each role, because they would then understand not only what happens in the technical systems they have access to, but also how decisions get made.
 
-I am not sure this is what will happen. A lot depends on whether companies use that capacity to do more instead of to cut, and on how much of the tacit knowledge, judgement and accountability can be captured at all.
+I am not sure this is what will happen. A lot depends on whether companies use that capacity to do more instead of to cut, and on how much of the unwritten knowledge, judgement and accountability can be captured at all.
 
 ---
 
