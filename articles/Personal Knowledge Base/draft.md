@@ -60,7 +60,7 @@ If I think about my knowledge base in a "visual" way, I see the typical graph of
 ## How my agents work with the knowledge base
 The root directory of my Knowledge Base is the starting point of all my agent sessions. When I start a new agent, it automatically reads the instructions in that root directory and understands that a lot of the information required for the task it is about to receive can be derived from this knowledge base. In my initial message to the agent, I typically start with "Look into the knowledge base to build the initial context". With the maturity of the knowledge base that I have today, this is often enough to make an agent very educated about the topic it should support me with.
 
-**Deep dive (expandable, interactive graphic): My agentic setup** - see `writing/personal-knowledge-base.html`; the graphic is a snapshot of an earlier version of `writing/agentic-setup.html`.
+**Deep dive (expandable, interactive graphic): My agentic setup** - see `writing/personal-knowledge-base.html`; the graphic is a copy of the final version of `writing/agentic-setup.html` (snapshot files `writing/agentic-snapshot.*`; re-copy them if the standalone page changes).
 
 Throughout a task, the agent is typically gathering new information, either because I share it directly with my agent, or because the agent finds that new information somewhere else. I therefore end all of my sessions with a standard skill that forces the agent to write all of the new information back into the knowledge base.
 
