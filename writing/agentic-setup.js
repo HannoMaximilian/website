@@ -1,7 +1,6 @@
 // Interactive overview of my agentic setup.
-// Clickable: the knowledge base, OmniGent, and the three skill groups.
-// Clicking one shows its description (and, for a skill group, the skills it holds)
-// in the detail panel.
+// Clickable: the knowledge base, OmniGent, the transcription software, and the three skill groups.
+// Clicking one shows its description (and, for a skill group, the skills it holds) below the graphic.
 (function () {
   var info = {
     kb: {
@@ -11,6 +10,10 @@
     omnigent: {
       title: 'OmniGent',
       text: 'My single interface for all of my work, and an abstraction layer across my agents. It lets me switch harnesses and models, and it is a nicer interface for me to work with them. It is also how I use the models and capabilities that Databricks provides.'
+    },
+    transcription: {
+      title: 'Personal transcription software',
+      text: 'I heavily use OpenWhispr. I have a keyboard shortcut for starting a transcription, and everything I say gets transcribed locally on my laptop. Nothing is sent anywhere.'
     },
     kbskills: {
       title: 'Skills for building the knowledge base',
@@ -43,7 +46,6 @@
   var title = root.querySelector('.ag2-detail-title');
   var body = root.querySelector('.ag2-detail-body');
   var detail = root.querySelector('.ag2-detail');
-  var closeBtn = root.querySelector('.ag2-detail-close');
   var items = root.querySelectorAll('.ag2-item');
   var current = null;
 
@@ -102,12 +104,6 @@
       requestAnimationFrame(function () { detail.classList.add('ag2-detail-open'); });
       current = n;
     });
-  });
-
-  if (closeBtn) closeBtn.addEventListener('click', function () {
-    var active = current;
-    close();
-    if (active) active.focus();
   });
 
   root.addEventListener('keydown', function (e) {

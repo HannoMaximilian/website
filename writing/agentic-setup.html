@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
     <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
-    <link href="../style.css?v=6" rel="stylesheet">
+    <link href="../style.css?v=7" rel="stylesheet">
     <title>My agentic setup (first version)</title>
     <link rel="icon" href="../img/hz_3.png">
 
@@ -51,29 +51,24 @@
         <div id="ag2">
           <div class="ag2-stage">
 
-            <!-- Top: me (working directly) and my transcription software feed into the agents (not clickable) -->
-            <div class="ag2-intro">
-              <div class="ag2-chip">
+            <!-- Top: everything goes through me; the transcription software is a companion I lean on heavily -->
+            <div class="ag2-top">
+              <div class="ag2-me">
                 <span class="ag2-glyph ag2-glyph-me">
                   <img src="../img/writing/me.jpg" width="58" height="58" alt="Portrait of Hanno Zang">
                 </span>
                 <span class="ag2-cap"><strong>Me</strong><br>I work with my agents directly</span>
               </div>
-              <div class="ag2-chip">
-                <span class="ag2-glyph" aria-hidden="true">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
+              <button type="button" class="ag2-item ag2-trans" data-id="transcription" aria-pressed="false">
+                <span class="ag2-trans-glyph" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
                 </span>
-                <span class="ag2-cap"><strong>Personal transcription software</strong><br>when I speak instead of type</span>
-              </div>
+                <span class="ag2-trans-cap"><strong>Personal transcription software</strong><br>I use it heavily</span>
+              </button>
             </div>
 
-            <!-- Two paths merging down into the agents box -->
-            <svg width="220" height="48" class="ag2-merge" viewBox="0 0 220 48" aria-hidden="true">
-              <path class="ag2-dashline" d="M66 3 C66 26 110 20 110 38" fill="none"/>
-              <path class="ag2-dashline" d="M154 3 C154 26 110 20 110 38" fill="none"/>
-              <path class="ag2-arrow" d="M110 47 l-5 -8 h10 z"/>
-            </svg>
-            <svg width="10" height="26" class="ag2-vintro" viewBox="0 0 10 26" aria-hidden="true"><line class="ag2-dashline" x1="5" y1="2" x2="5" y2="21"/><path class="ag2-arrow" d="M5 25 l-4 -6 h8 z"/></svg>
+            <!-- Single connector: everything flows from me into the agents box -->
+            <svg width="12" height="30" class="ag2-vintro" viewBox="0 0 12 30" aria-hidden="true"><line class="ag2-dashline" x1="6" y1="2" x2="6" y2="24"/><path class="ag2-arrow" d="M6 29 l-4.5 -7 h9 z"/></svg>
 
             <!-- Core: knowledge base + org knowledge (left) - agents with OmniGent (middle) - skills (right) -->
             <div class="ag2-core">
@@ -151,9 +146,9 @@
                   <span class="ag2-omni-head">OmniGent</span>
                   <span class="ag2-omni-sub">an abstraction layer across my agents</span>
                   <span class="ag2-robots" aria-hidden="true">
-                    <svg width="44" height="44" viewBox="0 0 48 48"><line x1="24" y1="5" x2="24" y2="11" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="4" r="2.4" fill="#e3262b"/><rect x="5" y="18" width="4.5" height="9" rx="2.2" fill="#2b2b2b"/><rect x="38.5" y="18" width="4.5" height="9" rx="2.2" fill="#2b2b2b"/><rect x="9" y="11" width="30" height="23" rx="8" fill="#2b2b2b"/><circle cx="18" cy="22" r="3.3" fill="#e3262b"/><circle cx="30" cy="22" r="3.3" fill="#e3262b"/><rect x="17" y="28" width="14" height="3" rx="1.5" fill="#ffffff" opacity=".55"/><rect x="14" y="36" width="20" height="7" rx="3.5" fill="#2b2b2b" opacity=".85"/></svg>
-                    <svg width="44" height="44" viewBox="0 0 48 48"><line x1="24" y1="5" x2="24" y2="11" stroke="#b81d22" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="4" r="2.4" fill="#2b2b2b"/><rect x="5" y="18" width="4.5" height="9" rx="2.2" fill="#e3262b"/><rect x="38.5" y="18" width="4.5" height="9" rx="2.2" fill="#e3262b"/><rect x="9" y="11" width="30" height="23" rx="8" fill="#e3262b"/><rect x="15.5" y="19" width="6" height="6" rx="2" fill="#ffffff"/><rect x="26.5" y="19" width="6" height="6" rx="2" fill="#ffffff"/><rect x="18" y="28" width="12" height="3" rx="1.5" fill="#ffffff" opacity=".6"/><rect x="14" y="36" width="20" height="7" rx="3.5" fill="#e3262b" opacity=".85"/></svg>
-                    <svg width="44" height="44" viewBox="0 0 48 48"><line x1="24" y1="5" x2="24" y2="11" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="4" r="2.4" fill="#e3262b"/><rect x="5.5" y="18.5" width="4" height="8" rx="2" fill="none" stroke="#2b2b2b" stroke-width="2"/><rect x="38.5" y="18.5" width="4" height="8" rx="2" fill="none" stroke="#2b2b2b" stroke-width="2"/><rect x="10" y="12" width="28" height="21" rx="7.5" fill="#ffffff" stroke="#2b2b2b" stroke-width="2.2"/><circle cx="18.5" cy="22" r="3" fill="#2b2b2b"/><circle cx="29.5" cy="22" r="3" fill="#2b2b2b"/><path d="M19 28.5 q5 3 10 0" fill="none" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><rect x="15" y="36" width="18" height="7" rx="3.5" fill="none" stroke="#2b2b2b" stroke-width="2"/></svg>
+                    <svg width="40" height="40" viewBox="0 0 40 40"><line x1="20" y1="4" x2="20" y2="9" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="3.2" r="2" fill="#e3262b"/><rect x="8" y="9" width="24" height="20" rx="8" fill="#2b2b2b"/><circle cx="15" cy="19" r="2.4" fill="#fff"/><circle cx="25" cy="19" r="2.4" fill="#fff"/></svg>
+                    <svg width="40" height="40" viewBox="0 0 40 40"><line x1="20" y1="4" x2="20" y2="9" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="3.2" r="2" fill="#e3262b"/><rect x="8" y="9" width="24" height="20" rx="8" fill="#2b2b2b"/><circle cx="15" cy="19" r="2.4" fill="#fff"/><circle cx="25" cy="19" r="2.4" fill="#fff"/></svg>
+                    <svg width="40" height="40" viewBox="0 0 40 40"><line x1="20" y1="4" x2="20" y2="9" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="3.2" r="2" fill="#e3262b"/><rect x="8" y="9" width="24" height="20" rx="8" fill="#2b2b2b"/><circle cx="15" cy="19" r="2.4" fill="#fff"/><circle cx="25" cy="19" r="2.4" fill="#fff"/></svg>
                   </span>
                 </button>
                 <span class="ag2-agents-cap">All agents, always grounded in the knowledge base</span>
@@ -170,7 +165,7 @@
 
               <!-- Skill groups (clickable, high level only) -->
               <div class="ag2-groups">
-                <button type="button" class="ag2-item ag2-group" data-id="kbskills" aria-pressed="false">
+                <button type="button" class="ag2-item ag2-group ag2-g-build" data-id="kbskills" aria-pressed="false">
                   <span class="ag2-group-mark" aria-hidden="true"></span>
                   <span class="ag2-group-text">
                     <strong>Skills for building the knowledge base</strong>
@@ -180,7 +175,7 @@
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
                   </span>
                 </button>
-                <button type="button" class="ag2-item ag2-group" data-id="daily" aria-pressed="false">
+                <button type="button" class="ag2-item ag2-group ag2-g-daily" data-id="daily" aria-pressed="false">
                   <span class="ag2-group-mark" aria-hidden="true"></span>
                   <span class="ag2-group-text">
                     <strong>Skills for day-to-day work</strong>
@@ -190,7 +185,7 @@
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
                   </span>
                 </button>
-                <button type="button" class="ag2-item ag2-group" data-id="org" aria-pressed="false">
+                <button type="button" class="ag2-item ag2-group ag2-g-org" data-id="org" aria-pressed="false">
                   <span class="ag2-group-mark" aria-hidden="true"></span>
                   <span class="ag2-group-text">
                     <strong>Organizational skills</strong>
@@ -205,16 +200,13 @@
             </div>
 
             <div class="ag2-detail" aria-live="polite" hidden>
-              <button type="button" class="ag2-detail-close" aria-label="Close">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="4" x2="12" y2="12"/><line x1="12" y1="4" x2="4" y2="12"/></svg>
-              </button>
               <p class="ag2-detail-title"></p>
               <div class="ag2-detail-body"></div>
             </div>
 
           </div>
         </div>
-        <script src="./agentic-setup.js?v=6" defer></script>
+        <script src="./agentic-setup.js?v=7" defer></script>
 </div>
 </div>
 </div>
