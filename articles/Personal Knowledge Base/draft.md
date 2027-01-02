@@ -33,7 +33,7 @@ All of the notes are kept concise, and they link to each other. All of the notes
 
 *Tab "Skills":*
 
-**Update knowledge base.** This is the proactive skill mentioned above. It goes through the "sources" listed in the notes, looks for new information there, asks me questions and points out contradictions. I run it on most days before closing the laptop.
+**Update knowledge base.** This is the proactive skill mentioned above. The main agent triggers many sub agents. They search the "sources" listed in the notes for new information, for each of the customers I work with and across all initiatives and topics. The agent then asks me questions and points out contradictions. It is one run that brings in new information across all customers, initiatives and topics in one go, and I run it on most days before closing the laptop.
 
 **Process transcripts.** When a meeting transcript is available, a sub agent creates a summary of the meeting. It also looks at the existing knowledge base and surfaces to the orchestrating agent all the conflicts and open questions that the new information would now cause. The skill then forces me to provide solutions to the conflicts and answers to the open questions.
 
