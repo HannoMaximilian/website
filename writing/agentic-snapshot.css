@@ -18,7 +18,7 @@
 .agd-dashline { fill: none; stroke: var(--agd-red); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 2 7; animation: agd-dash 1.1s linear infinite; }
 .agd-arrow { fill: var(--agd-red); }
 @keyframes agd-dash { to { stroke-dashoffset: -9; } }
-.agd-vintro { display: block; flex: 0 0 auto; }
+.agd-vintro { display: block; flex: 0 0 auto; margin-bottom: -52px; }
 
 /* Top: everything goes through me; transcription software is a companion (clickable) */
 .agd-top { position: relative; display: flex; justify-content: center; align-items: flex-start; width: 100%; }
@@ -152,6 +152,7 @@
   .agd-cap { max-width: 280px; }
   .agd-trans { position: static; margin: 0 auto; width: 100%; max-width: 280px; height: auto; }
   .agd-trans::before { display: none; }
+  .agd-vintro { margin-bottom: 0; }
   .agd-core { flex-direction: column; align-items: center; gap: 10px; }
   .agd-left, .agd-agents-box, .agd-groups { flex: none; width: 100%; max-width: 420px; }
   .agd-agents-box { order: 1; }
