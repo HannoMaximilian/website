@@ -89,7 +89,7 @@ I am not sure this is what will happen. A lot depends on whether companies use t
 
 ## Closing thoughts
 
-Working on this personal knowledge base has changed a lot about how I think about information, signal and noise. Beyond the practical value of a system that helps me in my daily work, I simply enjoy building it and thinking about these questions, and I find it fascinating to see where companies like Databricks are taking their products for building knowledge bases. It has also given me a new appreciation for meetings: watching my agents work their content into my knowledge base, I see how much relevant signal I actually get out of them.
+Building this personal knowledge base has made me think much more deeply about information, about signal and about noise, and about how to express and store knowledge coherently, so that it cannot be misunderstood and conflicts are easy to detect. Apart from the value of a system that helps me in my daily work, I simply enjoy working on these topics, and I find it fascinating to see where companies like Databricks are taking their products for building knowledge bases. It has also given me a new appreciation for meetings: watching my agents work their content into my knowledge base, I see how much relevant signal I actually get out of them.
 
 ---
 
