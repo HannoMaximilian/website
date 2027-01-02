@@ -41,7 +41,7 @@ All of the notes are kept concise, and they link to each other. All of the notes
 
 **Close session.** Whenever my agent works on something, it gets new information in its interaction with me. When the task is done, I call this skill to write the new information from the context back into the knowledge base.
 
-Knowledge gets into my knowledge base in two ways.
+Knowledge gets into my knowledge base in two ways:
 
 **By working on the knowledge base itself.** I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. Here I am building knowledge proactively, and this happens basically in two different ways:
 - **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.
