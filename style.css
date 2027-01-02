@@ -488,6 +488,9 @@ a:hover {
 /* the graphic needs more room than the text column: break out when open on wide screens */
 @media (min-width: 1200px) { .article details.deep-dive-graphic[open] { margin-left: -90px; margin-right: -90px; } }
 
+/* Indented block that belongs to the paragraph above it */
+.article .indent-block { margin-left: 1.5rem; }
+
 /* Agentic setup overview (interactive illustration, plain HTML/CSS/JS) */
 #ag2 {
   --ag2-red: #e3262b; --ag2-ink: #2b2b2b; --ag2-sand: #f1e9da;
