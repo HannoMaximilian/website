@@ -1,10 +1,10 @@
 # Thoughts on the personal knowledge base
 
-*Text as provided by Hanno (wording adjusted after his spoken feedback of 2026-12-31) (small typo fixes only: "und" -> "and", "fuflilled" -> "fulfilled", "things be true" -> "things to be true", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right", "were" -> "where", "that would I need" -> "that I would need"; the unclear "in which kind of ensure" is left as written). Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
+*Text as provided by Hanno (wording adjusted after his spoken feedback of 2026-12-31) (small typo fixes only: "und" -> "and", "the  overall" (double space) -> "the overall", "fuflilled" -> "fulfilled", "things be true" -> "things to be true", "extension" -> "extending", "expending" -> "expanding"/"expand", "wright" -> "right", "were" -> "where", "that would I need" -> "that I would need"; the unclear "in which kind of ensure" is left as written). Published HTML: `writing/personal-knowledge-base.html` - keep both in sync.*
 
 
 
-The faintest ink is better than the best memory
+In the following text, I want to share how I use a Karpathy-style Knowledge Base for my daily work, and how it integrates with the overall "Agentic Setup" that I currently use.
 ## Background
 A big part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, is easy, I failed for years to build a knowledge base system that fulfilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:
 - Keeping notes really up to date is a lot of work, it requires time that one needs to block
