@@ -89,7 +89,7 @@ I am not sure this is what will happen. A lot depends on whether companies use t
 
 ## Closing thoughts
 
-For now, this setup has changed how I work more than any tool in years. I am curious whether others who are building their own knowledge bases are seeing the same, and where you think the line between personal and company knowledge will settle.
+Working on this personal knowledge base has changed a lot about how I think about information, signal and noise. Beyond the practical value of a system that helps me in my daily work, I simply enjoy building it and thinking about these questions, and I find it fascinating to see where companies like Databricks are taking their products for building knowledge bases. It has also given me a new appreciation for meetings: watching my agents work their content into my knowledge base, I see how much relevant signal I actually get out of them.
 
 ---
 
