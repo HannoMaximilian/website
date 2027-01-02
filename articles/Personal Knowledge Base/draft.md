@@ -4,18 +4,18 @@
 
 
 
-In the following text, I want to share how I use a Karpathy-style Knowledge Base for my daily work, and how it integrates with the overall "Agentic Setup" that I currently use.
+In the following text, I want to share how I use a Karpathy-style Knowledge Base for my daily work, and how it fits into the wider agentic setup I use today.
 ## Background
 A big part of my professional life has always been about bringing clarity into fuzzy, somewhat messy topics, I enjoy this task a lot intellectually. But while building that clarity in my head, or even in discrete output like slides, is easy, I failed for years to build a knowledge base system that fulfilled my wish of continuously storing a clear representation of the topics I was working on. I tried physical notes on paper, OneNote and ultimately Obsidian, but all of these manual ways of notetaking failed because of the same reasons:
 - Keeping notes really up to date is a lot of work, it requires time that one needs to block
 - Since these notes are typically just yours personally, you sometimes feel as if you are doing busy work, just writing something down that is in your head anyway.
 
-When Andrej Karpathy shared his ["Second Brain"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (instructions for your agent on how to build a personal Wiki using Markdown files), this seemed super interesting and promising to me, because it seemed to solve both problems that I had before and that kept me from having a good working system:
+When Andrej Karpathy shared his ["LLM wiki"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) (instructions for your agent on how to build a personal Wiki using Markdown files), this seemed super interesting and promising to me, because it seemed to solve both problems that I had before and that kept me from having a good working system:
 - Your agent would do the work of choosing a structure and creating/maintaining notes
 - Since your agent will also use the Wiki to build the required context to act on your behalf, you very strongly know why you are doing this
 
 ## Building my own personal knowledge base
-I used Karpathy's markdown file as my starting point. But I soon realized that I needed certain changes for the system to work better for me: my own structure, my own adapted skills, and general adjustments for my way of working. I spent a lot of time adjusting and extending it, and my own knowledge base has become the center of my work.
+I used Karpathy's markdown file as my starting point. But I soon realized that I needed certain changes for the system to work better for me: my own structure, my own adapted skills, and general adjustments for my way of working. I spent a lot of time adjusting and extending it, and my own personal knowledge base, which could also be seen as a "second brain", has become the center of my work.
 
 **Deep dive (expandable box with tabs inside this chapter): My current Knowledge Base setup**
 
@@ -33,17 +33,17 @@ All of the notes are kept concise, and they link to each other. All of the notes
 
 *Tab "Skills":*
 
-**Update knowledge base.** This is the proactive skill mentioned above. The main agent triggers many sub agents. They search the "sources" listed in the notes for new information, for each of the customers I work with and across all initiatives and topics. The agent then asks me questions and points out contradictions. It is one run that brings in new information across all customers, initiatives and topics in one go, and I run it on most days before closing the laptop.
+**Update knowledge base.** This is the proactive skill mentioned above. The main agent triggers many sub agents. They search the "sources" listed in the notes for new information, for each of the customers I work with and across all initiatives and topics. The agent then asks me questions and points out contradictions. It is one run that brings in new information across all customers, initiatives and topics in one go.
 
 **Process transcripts.** When a meeting transcript is available, a sub agent creates a summary of the meeting. It also looks at the existing knowledge base and surfaces to the orchestrating agent all the conflicts and open questions that the new information would now cause. The skill then forces me to provide solutions to the conflicts and answers to the open questions.
 
-**Question me.** A derived version of the grill-me skill from Matt Pocock, in which I am asked about certain things. I use it often when I do some work related to a given customer, initiative or topic, so this knowledge gets built while I need it.
+**Question me.** This is a derived version of the grill-me skill from Matt Pocock, in which I am asked about certain things. I use it often when I do some work related to a given customer, initiative or topic, so this knowledge gets built while I need it.
 
 **Close session.** Whenever my agent works on something, it gets new information in its interaction with me. When the task is done, I call this skill to write the new information from the context back into the knowledge base.
 
 Knowledge gets into my knowledge base in two ways:
 
-**By working on the knowledge base itself.** I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. Here I am building knowledge proactively, and this happens basically in two different ways:
+**By working on the knowledge base itself.** I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, it now feels like my agent and I are expanding the boundary of what I know. Here I am building knowledge proactively, and this happens basically in two different ways:
 - **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.
 - **Expanding the knowledge frontier:** Purposefully telling the agent to ask me completely new questions that expand what is known. Here I heavily use a modified version of the grill-me skill from Matt Pocock.
 
@@ -59,7 +59,9 @@ The root directory of my Knowledge Base is the starting point of all my agent se
 Throughout a task, the agent is typically gathering new information, either because I share it directly with my agent, or because the agent finds that new information somewhere else. I therefore end all of my sessions with a standard skill that forces the agent to write all of the new information back into the knowledge base.
 
 ## What I want to do next
-Apart from the personal "Second Brain", most people also can leverage a sort of "Company Brain". At Databricks, we are blessed to be able to use our own products, Genie One running on top of Unity Ontology. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Pages, Metric Views), some "automatic/derived/uncurated" (learned knowledge snippets).
+Apart from the personal knowledge base, more and more people also can leverage a sort of "Company Brain". At Databricks, we get to use our own products, Genie One running on top of Unity Ontology. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Pages, Metric Views), some "automatic/derived/uncurated" (learned knowledge snippets).
+
+*These are my own views, not those of my employer.*
 
 Over the next weeks/months I plan to better integrate my personal knowledge base with the company brain. Thinking about the task literally "graphically", it seems obvious that I would need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology. My current idea would be to have two different kinds of connections:
 - **Deterministic:** referencing specific things, like Pages
@@ -69,9 +71,9 @@ Ideally, I will then try to keep my personal knowledge base as small as possible
 
 
 ## Thoughts about the future of personal knowledge management
-Thinking about the "Second Brain" and the "Company Brain" as they are today, I could imagine the following trends to happen over the next 1 to 3 years:
+Thinking about the personal knowledge base and the "Company Brain" as they are today, I could imagine the following trends to happen over the next 1 to 3 years:
 ### Personal knowledge will shrink
-I assume that there will be fewer of these personal "Second Brain" knowledge bases, and a much bigger "Company Brain". If the governance in company brains becomes good and granular enough, your purely personal pieces of information could stay available only to you, and to the agents that operate under your credentials. Then fewer people will make the effort of building their own "Second Brain", because the "Company Brain" will be more frictionless and automatic.
+I assume that there will be fewer of these personal knowledge bases, and a much bigger "Company Brain". If the governance in company brains becomes good and granular enough, your purely personal pieces of information could stay available only to you, and to the agents that operate under your credentials. Then fewer people will make the effort of building their own personal knowledge base, because the "Company Brain" will be more frictionless and automatic.
 
 I don't think it disappears entirely, though. A company brain only knows what happens in its systems, and some things, like half-formed thoughts or notes that should stay with me when I change jobs, I will probably still want to keep myself.
 
@@ -83,9 +85,13 @@ I assume that at some point, having a meeting that is not transcribed and not ad
 I believe that going forward, ensuring that the Company Brain is free of contradictions will become a declared goal of the organization, and extending it will become a major priority in itself. Potentially, certain people/domains/teams will be responsible for a subset of the overall Company Brain, and they will be continuously alerted whenever there are unclarities or contradictions in the knowledge base. This could finally put an end to the deeply contradicting documentation that can often be found in a typical Confluence space.
 
 ### An advanced Company Brain could have an effect on job redundancies
-I could imagine that once a Company Brain is mature, and it has deep access to data that describes the actions employees take in their daily work, it will become much easier to do the same work with fewer people. Agents could pick up a bigger part of the work in each role, because they would then understand not only what happens in the technical systems they have access to, but also how decisions get made.
+I could imagine that once a Company Brain is mature, and it has deep access to data that describes the actions employees take in their daily work, it will become much easier to do the same work with fewer people. Agents could pick up a bigger part of the work in each role, because they would then understand not only what happens in the technical systems they have access to, but also how decisions get made. For example, an agent that knows why a similar exception was approved last time, and who had to sign off on it, could prepare the next comparable decision without anyone having to reconstruct that history by hand.
 
 I am not sure this is what will happen. A lot depends on whether companies use that capacity to do more instead of to cut, and on how much of the unwritten knowledge, judgement and accountability can be captured at all.
+
+## Closing thoughts
+
+For now, this setup has changed how I work more than any tool in years. I am curious whether others who are building their own knowledge bases are seeing the same, and where you think the line between personal and company knowledge will settle.
 
 ---
 
