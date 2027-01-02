@@ -1,24 +1,80 @@
 // Interactive overview of my agentic setup.
-// Only the knowledge base and the individual skills are clickable; clicking one
-// shows its title and description in the detail panel.
+// Clickable: the knowledge base, OmniGent, and the three skill groups.
+// Clicking one shows its description (and, for a skill group, the skills it holds)
+// in the detail panel.
 (function () {
   var info = {
-    kb: ['Knowledge base', 'My Obsidian vault: concise, linked markdown notes about customers, people, initiatives and topics, each with sources and expectations about what belongs in it. The agents and I both work from it, so it is the one place where everything I know lives.'],
-    update: ['Update knowledge base', 'The proactive skill. The main agent triggers many sub agents that search the sources listed in the notes for new information, for each of my customers and across all initiatives and topics. The agent then asks me questions and points out contradictions. One run brings in new information across everything; I run it on most days before closing the laptop.'],
-    transcripts: ['Process transcripts', 'When a meeting transcript is available, a sub agent summarizes the meeting and checks it against the existing knowledge base. It reports conflicts and open questions to the orchestrating agent, and I have to resolve them.'],
-    question: ['Question me', 'A derived version of the grill-me skill from Matt Pocock. The agent asks me about certain things, so that knowledge gets built while I need it, for example when working on a customer, initiative or topic.'],
-    close: ['Close session', 'When a task is done, I call this skill to write the new information from the session back into the knowledge base.'],
-    slides: ['Generate presentations', 'Builds presentations, drawing on what the knowledge base knows about the topic.'],
-    cv: ['Generate CVs', 'Builds CVs from the information in the knowledge base.'],
-    travel: ['Travel invoice', 'Prepares my travel invoice, so I do not have to do it by hand.'],
-    more: ['\u2026 and more', 'Further skills for my day-to-day work. They all run on the same agents and are grounded in the same knowledge base.']
+    kb: {
+      title: 'Knowledge base',
+      text: 'My Obsidian vault: concise, linked markdown notes about customers, people, initiatives and topics, each with sources and expectations about what belongs in it. The agents and I both work from it, so it is the one place where everything I know lives.'
+    },
+    omnigent: {
+      title: 'OmniGent',
+      text: 'My single interface for all of my work, and an abstraction layer across my agents. It lets me switch harnesses and models, and it is a nicer interface for me to work with them. It is also how I use the models and capabilities that Databricks provides.'
+    },
+    kbskills: {
+      title: 'Skills for building the knowledge base',
+      intro: 'Skills that only exist to maintain and build the knowledge base.',
+      list: [
+        ['Update knowledge base', 'The proactive skill. The main agent triggers many sub agents that search the sources listed in the notes for new information, for each of my customers and across all initiatives and topics. The agent then asks me questions and points out contradictions. One run brings in new information across everything; I run it on most days before closing the laptop.'],
+        ['Process transcripts', 'When a meeting transcript is available, a sub agent summarizes the meeting and checks it against the existing knowledge base. It reports conflicts and open questions to the orchestrating agent, and I have to resolve them.'],
+        ['Question me', 'A derived version of the grill-me skill from Matt Pocock. The agent asks me about certain things, so that knowledge gets built while I need it, for example when working on a customer, initiative or topic.'],
+        ['Close session', 'When a task is done, I call this skill to write the new information from the session back into the knowledge base.']
+      ]
+    },
+    daily: {
+      title: 'Skills for day-to-day work',
+      intro: 'Skills I use for my general work.',
+      list: [
+        ['Generate presentations', 'Builds presentations, drawing on what the knowledge base knows about the topic.'],
+        ['Generate CVs', 'Builds CVs from the information in the knowledge base.'],
+        ['Travel invoice', 'Prepares my travel invoice, so I do not have to do it by hand.'],
+        ['\u2026 and more', 'Further skills for my day-to-day work. They all run on the same agents and are grounded in the same knowledge base.']
+      ]
+    },
+    org: {
+      title: 'Organizational skills',
+      text: 'Everything Databricks provides me for my work. I can use these skills, and they are maintained and quality guaranteed.'
+    }
   };
+
   var root = document.getElementById('ag2');
   if (!root) return;
   var title = root.querySelector('.ag2-detail-title');
-  var text = root.querySelector('.ag2-detail-text');
+  var body = root.querySelector('.ag2-detail-body');
   var detail = root.querySelector('.ag2-detail');
   var items = root.querySelectorAll('.ag2-item');
+
+  function render(d) {
+    title.textContent = d.title;
+    body.textContent = '';
+    if (d.text) {
+      var p = document.createElement('p');
+      p.className = 'ag2-detail-text';
+      p.textContent = d.text;
+      body.appendChild(p);
+    }
+    if (d.intro) {
+      var pi = document.createElement('p');
+      pi.className = 'ag2-detail-text';
+      pi.textContent = d.intro;
+      body.appendChild(pi);
+    }
+    if (d.list) {
+      var ul = document.createElement('ul');
+      ul.className = 'ag2-detail-list';
+      d.list.forEach(function (row) {
+        var li = document.createElement('li');
+        var b = document.createElement('strong');
+        b.textContent = row[0];
+        li.appendChild(b);
+        li.appendChild(document.createTextNode(' ' + row[1]));
+        ul.appendChild(li);
+      });
+      body.appendChild(ul);
+    }
+  }
+
   items.forEach(function (n) {
     n.addEventListener('click', function () {
       var d = info[n.getAttribute('data-id')];
@@ -29,8 +85,7 @@
       });
       n.classList.add('active');
       n.setAttribute('aria-pressed', 'true');
-      title.textContent = d[0];
-      text.textContent = d[1];
+      render(d);
       if (detail) detail.classList.add('ag2-detail-filled');
     });
   });

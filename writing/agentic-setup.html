@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
     <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
-    <link href="../style.css?v=3" rel="stylesheet">
+    <link href="../style.css?v=5" rel="stylesheet">
     <title>My agentic setup (first version)</title>
     <link rel="icon" href="../img/hz_3.png">
 
@@ -46,147 +46,139 @@
     <div class="col-xl-9 col-lg-10 col-sm-11 col-xs-11 pb-5 article">
         <p class="article-meta"><a href="../writing.html">&larr; Writing</a></p>
         <h2>My agentic setup</h2>
-        <p class="article-meta">First version &middot; the knowledge base and each skill can be clicked for a short description</p>
+        <p class="article-meta">First version &middot; tap the knowledge base, OmniGent or a group of skills for more</p>
 
         <div id="ag2">
           <div class="ag2-stage">
 
-            <!-- Interface flow: me, transcription, OmniGent (not clickable) -->
-            <div class="ag2-flow">
+            <!-- Interface: me + transcription software talk to OmniGent (not clickable) -->
+            <div class="ag2-intro">
               <div class="ag2-chip">
                 <span class="ag2-glyph" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
                 </span>
                 <span class="ag2-cap">Me, speaking</span>
               </div>
               <svg width="42" height="10" class="ag2-link" viewBox="0 0 48 10" aria-hidden="true"><line x1="3" y1="5" x2="45" y2="5"/></svg>
               <div class="ag2-chip">
                 <span class="ag2-glyph" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="10" x2="4" y2="14"/><line x1="8" y1="7" x2="8" y2="17"/><line x1="12" y1="4" x2="12" y2="20"/><line x1="16" y1="7.5" x2="16" y2="16.5"/><line x1="20" y1="10" x2="20" y2="14"/></svg>
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="10" x2="4" y2="14"/><line x1="8" y1="7" x2="8" y2="17"/><line x1="12" y1="4" x2="12" y2="20"/><line x1="16" y1="7.5" x2="16" y2="16.5"/><line x1="20" y1="10" x2="20" y2="14"/></svg>
                 </span>
                 <span class="ag2-cap">Personal transcription software</span>
               </div>
-              <svg width="42" height="10" class="ag2-link" viewBox="0 0 48 10" aria-hidden="true"><line x1="3" y1="5" x2="45" y2="5"/></svg>
-              <div class="ag2-chip">
-                <span class="ag2-glyph ag2-glyph-omni" aria-hidden="true">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2.5 20.1 7v10L12 21.5 3.9 17V7z"/><circle cx="12" cy="12" r="3.2"/></svg>
+            </div>
+
+            <svg width="10" height="30" class="ag2-vlink ag2-vlink-intro" viewBox="0 0 10 30" aria-hidden="true"><line x1="5" y1="2" x2="5" y2="28"/></svg>
+
+            <!-- Core: knowledge base (left) - OmniGent layer with agents (middle) - skills (right) -->
+            <div class="ag2-core">
+
+              <!-- Knowledge base (clickable) -->
+              <button type="button" class="ag2-item ag2-kb" data-id="kb" aria-pressed="false">
+                <span class="ag2-kb-art" aria-hidden="true">
+                  <svg width="150" height="100" viewBox="0 0 150 100">
+                    <defs>
+                      <radialGradient id="ag2glow" cx="50%" cy="46%" r="55%"><stop offset="0" stop-color="#e3262b" stop-opacity=".22"/><stop offset="1" stop-color="#e3262b" stop-opacity="0"/></radialGradient>
+                    </defs>
+                    <rect x="0" y="0" width="150" height="100" rx="16" fill="url(#ag2glow)"/>
+                    <path d="M12 74 Q48 58 78 70 T140 60 V92 H12 Z" fill="#e2d4bb" opacity=".65"/>
+                    <g fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-linecap="round" opacity=".85">
+                      <path d="M40 36 Q70 22 104 32"/>
+                      <path d="M40 36 Q52 60 75 58"/>
+                      <path d="M104 32 Q102 50 75 58"/>
+                      <path d="M75 58 Q50 64 34 74"/>
+                      <path d="M75 58 Q104 60 118 74"/>
+                    </g>
+                    <rect x="25" y="65" width="20" height="20" rx="5" transform="rotate(12 35 75)" fill="#2b2b2b"/>
+                    <circle cx="40" cy="36" r="13" fill="#e3262b"/>
+                    <circle cx="104" cy="32" r="10" fill="#2b2b2b"/>
+                    <circle cx="118" cy="74" r="11" fill="#e3262b"/>
+                    <circle cx="75" cy="58" r="11" fill="#fff" stroke="#2b2b2b" stroke-width="2.4"/>
+                  </svg>
                 </span>
-                <span class="ag2-cap">OmniGent &ndash; the single interface for all my work</span>
-              </div>
-            </div>
+                <span class="ag2-kb-text">
+                  <strong>Knowledge base</strong>
+                  <span>My Obsidian vault &middot; the one place where everything I know lives</span>
+                </span>
+              </button>
 
-            <svg width="10" height="34" class="ag2-vlink" viewBox="0 0 10 34" aria-hidden="true"><line x1="5" y1="2" x2="5" y2="32"/></svg>
-
-            <!-- Agents (not clickable) -->
-            <div class="ag2-agents">
-              <span class="ag2-orbs" aria-hidden="true">
-                <svg width="128" height="46" viewBox="0 0 150 54">
-                  <defs>
-                    <radialGradient id="ag2o1" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#6d6d6d"/><stop offset="1" stop-color="#2b2b2b"/></radialGradient>
-                    <radialGradient id="ag2o2" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ff5b5f"/><stop offset="1" stop-color="#e3262b"/></radialGradient>
-                    <radialGradient id="ag2o3" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1e9da"/></radialGradient>
-                  </defs>
-                  <circle cx="33" cy="30" r="17" fill="url(#ag2o1)"/>
-                  <circle cx="117" cy="30" r="17" fill="url(#ag2o3)" stroke="#2b2b2b" stroke-width="1.6"/>
-                  <circle cx="75" cy="25" r="22" fill="url(#ag2o2)"/>
-                </svg>
-              </span>
-              <span class="ag2-cap ag2-cap-wide">Agents &ndash; all of them, always grounded in the knowledge base</span>
-            </div>
-
-            <div class="ag2-ground">
-              <svg width="10" height="36" class="ag2-vlink ag2-vlink-two" viewBox="0 0 10 36" aria-hidden="true"><line x1="5" y1="2" x2="5" y2="34"/></svg>
-              <span class="ag2-ground-label" aria-hidden="true">reads for context &middot; writes back</span>
-            </div>
-
-            <!-- Knowledge base: the center (clickable) -->
-            <button type="button" class="ag2-item ag2-kb" data-id="kb" aria-pressed="false">
-              <span class="ag2-kb-art" aria-hidden="true">
-                <svg width="148" height="98" viewBox="0 0 150 100">
-                  <defs>
-                    <radialGradient id="ag2glow" cx="50%" cy="46%" r="55%"><stop offset="0" stop-color="#e3262b" stop-opacity=".22"/><stop offset="1" stop-color="#e3262b" stop-opacity="0"/></radialGradient>
-                  </defs>
-                  <rect x="0" y="0" width="150" height="100" rx="16" fill="url(#ag2glow)"/>
-                  <path d="M12 74 Q48 58 78 70 T140 60 V92 H12 Z" fill="#e2d4bb" opacity=".65"/>
-                  <g fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-linecap="round" opacity=".85">
-                    <path d="M40 36 Q70 22 104 32"/>
-                    <path d="M40 36 Q52 60 75 58"/>
-                    <path d="M104 32 Q102 50 75 58"/>
-                    <path d="M75 58 Q50 64 34 74"/>
-                    <path d="M75 58 Q104 60 118 74"/>
-                  </g>
-                  <rect x="25" y="65" width="20" height="20" rx="5" transform="rotate(12 35 75)" fill="#2b2b2b"/>
-                  <circle cx="40" cy="36" r="13" fill="#e3262b"/>
-                  <circle cx="104" cy="32" r="10" fill="#2b2b2b"/>
-                  <circle cx="118" cy="74" r="11" fill="#e3262b"/>
-                  <circle cx="75" cy="58" r="11" fill="#fff" stroke="#2b2b2b" stroke-width="2.4"/>
-                </svg>
-              </span>
-              <span class="ag2-kb-text">
-                <strong>Knowledge base</strong>
-                <span>My Obsidian vault &middot; the center of information for every agent, and for me</span>
-              </span>
-            </button>
-
-            <!-- Branch down to the two skill groups -->
-            <svg width="230" height="42" class="ag2-branch" viewBox="0 0 220 42" aria-hidden="true"><path d="M110 1 V13 M110 13 C110 32 66 18 52 41 M110 13 C110 32 154 18 168 41" fill="none"/></svg>
-            <svg width="10" height="28" class="ag2-vlink ag2-vlink-m" viewBox="0 0 10 28" aria-hidden="true"><line x1="5" y1="2" x2="5" y2="26"/></svg>
-
-            <!-- Skills -->
-            <div class="ag2-skills">
-              <div class="ag2-group">
-                <p class="ag2-group-label">Skills for building the knowledge base</p>
-                <div class="ag2-tiles">
-                  <button type="button" class="ag2-item ag2-skill" data-id="update" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3.5V8h-4.5"/><circle cx="12" cy="12" r="2.4" fill="#e3262b" stroke="none"/></svg></span>
-                    <span class="ag2-skill-name">Update knowledge base</span>
-                  </button>
-                  <button type="button" class="ag2-item ag2-skill" data-id="transcripts" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><line x1="9" y1="9" x2="9" y2="12"/><line x1="12" y1="7.5" x2="12" y2="13.5"/><line x1="15" y1="9" x2="15" y2="12"/><line x1="9" y1="17" x2="15" y2="17" stroke="#e3262b"/></svg></span>
-                    <span class="ag2-skill-name">Process transcripts</span>
-                  </button>
-                  <button type="button" class="ag2-item ag2-skill" data-id="question" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2V14a2 2 0 0 1-2 2H10l-4 3.5V16H6.5a2 2 0 0 1-2-2z"/><path d="M10 8.3a2 2 0 1 1 3 1.8c-.8.5-1 .9-1 1.7" stroke="#e3262b"/><circle cx="12" cy="13.6" r=".5" fill="#e3262b" stroke="none"/></svg></span>
-                    <span class="ag2-skill-name">Question me</span>
-                  </button>
-                  <button type="button" class="ag2-item ag2-skill" data-id="close" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2 11 14.7l5-5.6" stroke="#e3262b"/></svg></span>
-                    <span class="ag2-skill-name">Close session</span>
-                  </button>
-                </div>
+              <!-- Grounding connector: knowledge base <-> agents -->
+              <div class="ag2-conn ag2-conn-ground">
+                <svg width="46" height="12" class="ag2-hlink" viewBox="0 0 46 12" aria-hidden="true"><line x1="2" y1="6" x2="44" y2="6"/></svg>
+                <span class="ag2-conn-label">reads for context<br>writes back</span>
               </div>
 
-              <div class="ag2-group">
-                <p class="ag2-group-label">Skills for day-to-day work</p>
-                <div class="ag2-tiles">
-                  <button type="button" class="ag2-item ag2-skill" data-id="slides" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="12" y1="16" x2="12" y2="20"/><line x1="9" y1="20" x2="15" y2="20"/><path d="M7 12l3-3 2.3 2.3L17 7" stroke="#e3262b"/></svg></span>
-                    <span class="ag2-skill-name">Generate presentations</span>
-                  </button>
-                  <button type="button" class="ag2-item ag2-skill" data-id="cv" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><circle cx="12" cy="9" r="2.4"/><path d="M8.3 16.5a3.7 3.7 0 0 1 7.4 0" stroke="#e3262b"/></svg></span>
-                    <span class="ag2-skill-name">Generate CVs</span>
-                  </button>
-                  <button type="button" class="ag2-item ag2-skill" data-id="travel" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h11v18l-2.2-1.4-2.2 1.4-2.1-1.4-2.3 1.4V3Z"/><line x1="9.5" y1="8" x2="14.5" y2="8"/><line x1="9.5" y1="11.5" x2="14.5" y2="11.5" stroke="#e3262b"/><line x1="9.5" y1="15" x2="13" y2="15"/></svg></span>
-                    <span class="ag2-skill-name">Travel invoice</span>
-                  </button>
-                  <button type="button" class="ag2-item ag2-skill" data-id="more" aria-pressed="false">
-                    <span class="ag2-skill-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="12" r="1.7" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.7" fill="#e3262b" stroke="none"/><circle cx="18" cy="12" r="1.7" fill="currentColor" stroke="none"/></svg></span>
-                    <span class="ag2-skill-name">&hellip; and more</span>
-                  </button>
-                </div>
+              <!-- OmniGent layer (clickable) containing the agents -->
+              <button type="button" class="ag2-item ag2-omni" data-id="omnigent" aria-pressed="false">
+                <span class="ag2-omni-head">OmniGent</span>
+                <span class="ag2-omni-sub">an abstraction layer across my agents</span>
+                <span class="ag2-orbs" aria-hidden="true">
+                  <svg width="150" height="52" viewBox="0 0 150 54">
+                    <defs>
+                      <radialGradient id="ag2o1" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#6d6d6d"/><stop offset="1" stop-color="#2b2b2b"/></radialGradient>
+                      <radialGradient id="ag2o2" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ff5b5f"/><stop offset="1" stop-color="#e3262b"/></radialGradient>
+                      <radialGradient id="ag2o3" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1e9da"/></radialGradient>
+                    </defs>
+                    <circle cx="33" cy="30" r="16" fill="url(#ag2o1)"/>
+                    <circle cx="117" cy="30" r="16" fill="url(#ag2o3)" stroke="#2b2b2b" stroke-width="1.6"/>
+                    <circle cx="75" cy="25" r="21" fill="url(#ag2o2)"/>
+                  </svg>
+                </span>
+                <span class="ag2-omni-cap">Agents &ndash; all of them, always grounded in the knowledge base</span>
+              </button>
+
+              <!-- Use connector: agents -> skills -->
+              <div class="ag2-conn ag2-conn-use">
+                <svg width="46" height="12" class="ag2-hlink" viewBox="0 0 46 12" aria-hidden="true"><line x1="2" y1="6" x2="44" y2="6"/></svg>
+                <span class="ag2-conn-label">uses</span>
               </div>
+
+              <!-- Skill groups (clickable, high level only) -->
+              <div class="ag2-groups">
+                <button type="button" class="ag2-item ag2-group" data-id="kbskills" aria-pressed="false">
+                  <span class="ag2-group-mark" aria-hidden="true"></span>
+                  <span class="ag2-group-text">
+                    <strong>Skills for building the knowledge base</strong>
+                    <span>Maintain and build the knowledge base</span>
+                  </span>
+                  <span class="ag2-group-chevron" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+                  </span>
+                </button>
+                <button type="button" class="ag2-item ag2-group" data-id="daily" aria-pressed="false">
+                  <span class="ag2-group-mark" aria-hidden="true"></span>
+                  <span class="ag2-group-text">
+                    <strong>Skills for day-to-day work</strong>
+                    <span>My general day-to-day work</span>
+                  </span>
+                  <span class="ag2-group-chevron" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+                  </span>
+                </button>
+                <button type="button" class="ag2-item ag2-group" data-id="org" aria-pressed="false">
+                  <span class="ag2-group-mark" aria-hidden="true"></span>
+                  <span class="ag2-group-text">
+                    <strong>Organizational skills</strong>
+                    <span>Provided and maintained by Databricks</span>
+                  </span>
+                  <span class="ag2-group-chevron" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+                  </span>
+                </button>
+              </div>
+
             </div>
 
             <div class="ag2-detail" aria-live="polite">
               <p class="ag2-detail-title">Explore the setup</p>
-              <p class="ag2-detail-text">Tap a skill or the knowledge base to see what it does.</p>
+              <div class="ag2-detail-body">
+                <p class="ag2-detail-text">Tap the knowledge base, OmniGent or a group of skills to see more.</p>
+              </div>
             </div>
 
           </div>
         </div>
-        <script src="./agentic-setup.js?v=3" defer></script>
+        <script src="./agentic-setup.js?v=4" defer></script>
 </div>
 </div>
 </div>
