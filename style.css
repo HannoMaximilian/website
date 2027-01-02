@@ -507,7 +507,7 @@ a:hover {
 .ag2-dashline { fill: none; stroke: var(--ag2-red); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 2 7; animation: ag2-dash 1.1s linear infinite; }
 .ag2-arrow { fill: var(--ag2-red); }
 @keyframes ag2-dash { to { stroke-dashoffset: -9; } }
-.ag2-vintro { display: block; flex: 0 0 auto; }
+.ag2-vintro { display: block; flex: 0 0 auto; margin-bottom: -52px; }
 
 /* Top: everything goes through me; transcription software is a companion (clickable) */
 .ag2-top { position: relative; display: flex; justify-content: center; align-items: flex-start; width: 100%; }
@@ -641,6 +641,7 @@ a:hover {
   .ag2-cap { max-width: 280px; }
   .ag2-trans { position: static; margin: 0 auto; width: 100%; max-width: 280px; height: auto; }
   .ag2-trans::before { display: none; }
+  .ag2-vintro { margin-bottom: 0; }
   .ag2-core { flex-direction: column; align-items: center; gap: 10px; }
   .ag2-left, .ag2-agents-box, .ag2-groups { flex: none; width: 100%; max-width: 420px; }
   .ag2-agents-box { order: 1; }
