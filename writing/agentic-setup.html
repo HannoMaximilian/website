@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+    <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+    <link href="../style.css" rel="stylesheet">
+    <title>My agentic setup (first version)</title>
+    <link rel="icon" href="../img/hz_3.png">
+
+
+
+
+</head>
+
+
+<body>
+    <nav class="navbar navbar-expand-sm navbar-light"> 
+        <a href='../index.html' class="navbar-brand" style="margin-left: 20px;">Hanno Maximilian Zang</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu" style="margin:10px;">
+    <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+            <a href="../index.html" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+            <a href="../aboutme.html" class="nav-link">About Me</a>
+        </li>
+        <li class="nav-item">
+            <a  href="../photography.html" class="nav-link">Photography</a>
+        </li>
+        <li class="nav-item">
+            <a id="selected" href="../writing.html" class="nav-link">Writing</a>
+        </li>
+    </ul>
+    </div>
+</nav>
+
+
+<!-- Overview-->
+<div class="container-fluid"  style="padding-top: 70px;">
+    <div class="row justify-content-center">
+    <div class="col-xl-9 col-lg-10 col-sm-11 col-xs-11 pb-5 article">
+        <p class="article-meta"><a href="../writing.html">&larr; Writing</a></p>
+        <h2>My agentic setup</h2>
+        <p class="article-meta">First version &middot; click on any element for a short description</p>
+
+        <div class="agentic" id="agentic">
+
+            <div class="ag-row">
+                <button type="button" class="ag-node ag-plain" data-id="me">Me</button>
+                <span class="ag-arrow" aria-hidden="true">&rarr;</span>
+                <button type="button" class="ag-node ag-plain" data-id="voice">Personal transcription software</button>
+                <span class="ag-arrow" aria-hidden="true">&rarr;</span>
+                <button type="button" class="ag-node ag-plain" data-id="omni">OmniGent<small>single interface</small></button>
+            </div>
+            <div class="ag-arrow ag-down" aria-hidden="true">&darr;</div>
+
+            <button type="button" class="ag-node ag-agents" data-id="agents">Agents<small>all of them, no matter which</small></button>
+
+            <div class="ag-links" aria-hidden="true">
+                <span>uses &darr;</span>
+                <span class="ag-grounded">&uarr;&darr; always grounded in</span>
+                <span>uses &darr;</span>
+            </div>
+
+            <div class="ag-grid">
+                <div class="ag-panel ag-left">
+                    <p class="ag-panel-title">Skills for building the knowledge base</p>
+                    <button type="button" class="ag-node ag-skill" data-id="update">Update knowledge base</button>
+                    <button type="button" class="ag-node ag-skill" data-id="transcripts">Process transcripts</button>
+                    <button type="button" class="ag-node ag-skill" data-id="question">Question me</button>
+                    <button type="button" class="ag-node ag-skill" data-id="close">Close session</button>
+                </div>
+                <div class="ag-panel ag-center">
+                    <button type="button" class="ag-node ag-kb" data-id="kb">Knowledge base<small>Obsidian vault</small></button>
+                    <span class="ag-kb-note">the center of information for every agent, and for me</span>
+                </div>
+                <div class="ag-panel ag-right">
+                    <p class="ag-panel-title">Skills for day-to-day work</p>
+                    <button type="button" class="ag-node ag-skill" data-id="slides">Generate presentations</button>
+                    <button type="button" class="ag-node ag-skill" data-id="cv">Generate CVs</button>
+                    <button type="button" class="ag-node ag-skill" data-id="travel">Travel invoice</button>
+                    <button type="button" class="ag-node ag-skill" data-id="more">&hellip; and more</button>
+                </div>
+            </div>
+
+            <div class="ag-detail" id="ag-detail" aria-live="polite">
+                <p class="ag-detail-title">Click on an element</p>
+                <p class="ag-detail-text">Each box in this overview can be clicked to show a short description.</p>
+            </div>
+        </div>
+        <script src="./agentic-setup.js" defer></script>
+</div>
+</div>
+</div>
+
+
+
+</body>
+
+<footer id="footer">
+    <small>
+        <a href="../privacy_en.html" style="color:white;">Privacy</a> &middot;
+        <a href="../privacy_de.html" style="color:white;">Datenschutz</a>
+    </small>
+</footer>
+
+</html>

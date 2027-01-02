@@ -482,3 +482,34 @@ a:hover {
 .article .deep-dive .nav-tabs .nav-link:hover { color: red; }
 .article .deep-dive .nav-tabs .nav-link.active { color: red; border-bottom-color: red; background: transparent; }
 .article .deep-dive .tab-pane > :last-child { margin-bottom: 14px; }
+
+/* Agentic setup overview (interactive, plain HTML/CSS/JS) */
+.agentic { margin: 28px 0; }
+.agentic button.ag-node { display: block; font-family: Lato; font-size: 1rem; line-height: 1.3; text-align: center; cursor: pointer; border: 2px solid #2b2b2b; border-radius: 12px; background: #fff; color: #2b2b2b; padding: 10px 14px; }
+.agentic button.ag-node small { display: block; font-size: 0.78rem; opacity: 0.75; margin-top: 2px; }
+.agentic button.ag-node:hover { border-color: red; }
+.agentic button.ag-node.active { border-color: red; box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.18); }
+.agentic .ag-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+.agentic .ag-arrow { color: #888; font-size: 1.3rem; }
+.agentic .ag-down { text-align: center; margin: 4px 0; }
+.agentic .ag-agents { width: 100%; background: #2b2b2b !important; color: #fff !important; }
+.agentic .ag-agents.active, .agentic .ag-agents:hover { border-color: red !important; }
+.agentic .ag-links { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: 14px; text-align: center; font-size: 0.85rem; color: #777; margin: 6px 0; }
+.agentic .ag-links .ag-grounded { color: red; font-weight: 700; }
+.agentic .ag-grid { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: 14px; align-items: stretch; }
+.agentic .ag-panel { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 14px; background: #f1e9da; }
+.agentic .ag-panel-title { margin: 0 0 2px; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: #555; }
+.agentic .ag-center { justify-content: center; align-items: center; background: #fdf0f0; }
+.agentic button.ag-kb { width: 100%; padding: 26px 14px; font-size: 1.25rem; background: red; border-color: red; color: #fff; }
+.agentic button.ag-kb:hover, .agentic button.ag-kb.active { border-color: #2b2b2b; }
+.agentic .ag-kb-note { font-size: 0.85rem; color: #777; text-align: center; margin-top: 6px; }
+.agentic .ag-detail { margin-top: 18px; padding: 14px 18px; border-radius: 14px; background: #fff; border: 2px solid red; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12); }
+.agentic .ag-detail p { margin: 0; }
+.agentic .ag-detail-title { font-size: 1.1rem; color: red; margin-bottom: 4px !important; }
+@media (max-width: 767px) {
+  .agentic .ag-detail { position: sticky; bottom: 12px; }
+  .agentic .ag-links { display: none; }
+  .agentic .ag-grid { grid-template-columns: 1fr; margin-top: 10px; }
+  .agentic .ag-center { order: -1; }
+  .agentic .ag-row .ag-arrow { display: none; }
+}

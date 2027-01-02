@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 const B = (process.argv[2] || 'http://127.0.0.1:8765/').replace(/\/?$/, '/');
 const norm = u => u.replace(/\.html$/, '').replace(/\/$/, '');
 const pages = ['index.html', 'aboutme.html', 'photography.html', 'china.html', 'ethiopia.html', 'iran.html',
-  'pakistan.html', 'writing.html', 'writing/personal-knowledge-base.html', 'projects/investment_insight.html', 'projects/technologymap.html',
+  'pakistan.html', 'writing.html', 'writing/personal-knowledge-base.html', 'writing/agentic-setup.html', 'projects/investment_insight.html', 'projects/technologymap.html',
   'projects/website.html', 'privacy_en.html', 'privacy_de.html'];
 const fails = [];
 const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails.push(m); };
@@ -53,6 +53,7 @@ const at = (p, path) => norm(p.url()) === norm(B + path);
   await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'article page: relative navbar link');
   await go('writing/personal-knowledge-base.html');
   for (const [t, pane] of [['Skills', '#pane-skills'], ['Way of working', '#pane-way'], ['Structure', '#pane-pages']]) { await p.click(`.deep-dive button:text-is("${t}")`); await p.waitForTimeout(400); ok(await p.isVisible(pane), 'deep-dive tab: ' + t); }
+  await go('writing/agentic-setup.html'); await p.click('.ag-node[data-id="kb"]'); ok((await p.textContent('.ag-detail-title')) === 'Knowledge base', 'agentic overview: click shows description');
   await go('projects/website.html'); await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'projects/ page: relative navbar link');
   await go('projects/website.html'); await click('#footer a:text-is("Datenschutz")'); ok(at(p, 'privacy_de.html'), 'projects/ page: relative footer link');
   await go('projects/technologymap.html');
