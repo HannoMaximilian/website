@@ -27,6 +27,8 @@ I enforce that all the notes (markdown files) that the agent creates are about o
 - **Initiative page** -> A bigger "thing" or project that I am jointly working with the customer on. Something that is connected to the engagement I am responsible for
 - **Topic page** -> Basically just a smaller side-topic that I watch and sometimes influence
 
+Each of these kinds of pages also has associated expectations, to make sure that the right kind of information gets written into it. They do not force the entire file to be a certain way, but they make sure that the agent knows which pieces of information I want to have.
+
 All of the notes are kept concise, and they link to each other. All of the notes also have a section "sources", which points to the places where new information can be found (e.g. Google Drive folder with documents, Slack Channels, names of Google Meet cadences where we have note taking enabled). This way, the agent regularly searches for new information proactively. I trigger that proactive search with a skill that I run on most days before closing the laptop. This skill is also the main method I have for searching for contradictions.
 
 *Tab "Skills":*
