@@ -1,5 +1,5 @@
 // Interactive overview of my agentic setup.
-// Clickable: the knowledge base, OmniGent, the transcription software, and the three skill groups.
+// Clickable: the knowledge base, Omnigent, the transcription software, and the three skill groups.
 // Clicking one shows a short description below the graphic (bold title, then normal text).
 // The description area reserves a fixed height (the longest description) so the layout never jumps.
 (function () {
@@ -9,7 +9,7 @@
       text: 'My Obsidian vault: concise, linked markdown notes about customers, people, initiatives and topics, each with sources and expectations about what belongs in it. The agents and I both work from it, so it is the one place where everything I know lives.'
     },
     omnigent: {
-      title: 'OmniGent',
+      title: 'Omnigent',
       text: 'My single interface for all of my work, and an abstraction layer across my agents. It lets me switch harnesses and models, and it is a nicer interface for me to work with them. It is a Databricks product, and internally it is well integrated into our overall system architecture.'
     },
     transcription: {

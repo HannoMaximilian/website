@@ -89,7 +89,7 @@
 .agd-conn-label { font-size: 0.58rem; line-height: 1.3; letter-spacing: 0.03em; text-transform: uppercase; font-weight: 700; color: var(--agd-red); text-align: center; }
 .agd-hlink { display: block; }
 
-/* Agents box (clickable) with the OmniGent layer as a plain illustration inside it */
+/* Agents box (clickable) with the Omnigent layer as a plain illustration inside it */
 .agd-agents-box {
   flex: 1.3 1 230px; max-width: 320px; border: 0; cursor: pointer; font-family: Lato; color: var(--agd-ink);
   display: flex; flex-direction: column; align-items: center; gap: 8px;
