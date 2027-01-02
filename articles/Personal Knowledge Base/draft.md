@@ -22,7 +22,7 @@ I used Karpathy's markdown file as my starting point. But I soon realized that I
 *Tab "Structure":*
 
 I enforce that all the notes (markdown files) that the agent creates are about one of the following categories:
-- **Customer page** -> The main overview page of all the customers I work with. From here, all other related initiatives, topics and people are referenced
+- **Customer page** -> The main overview page of one customer. I have one of these for each customer I work with, it is not one file with all the customers in it. From here, all other related initiatives, topics and people are referenced
 - **Person page** -> Short note on people I work with, mostly referencing the initiatives and topics they work on
 - **Initiative page** -> A bigger "thing" or project that I am jointly working with the customer on. Something that is connected to the engagement I am responsible for
 - **Topic page** -> Basically just a smaller side-topic that I watch and sometimes influence
@@ -73,7 +73,7 @@ Ideally, I will then try to keep my personal knowledge base as small as possible
 
 
 ## Thoughts about the future of personal knowledge management
-Based on where we currently are with this topic, I assume the following things to be true about the future:
+Thinking about the "Second Brain" and the "Company Brain" as they are today, I could imagine the following trends to happen over the next 1 to 3 years:
 ### Personal knowledge will shrink
 I assume that there will be fewer of these personal "Second Brain" knowledge bases, and a much bigger "Company Brain". If the governance in company brains becomes good and granular enough, your purely personal pieces of information could stay available only to you, and to the agents that operate under your credentials. Then fewer people will make the effort of building their own "Second Brain", because the "Company Brain" will be more frictionless and automatic.
 
@@ -82,7 +82,7 @@ I don't think it disappears entirely, though. A company brain only knows what ha
 ### Everything will be transcribed
 I assume that at some point, having a meeting that is not transcribed and not added to the company brain will appear as useless. Everything will be transcribed and processed automatically, without employees having to set things up accordingly.
 
-### An advanced Company Brain could lead to job redundancies
+### An advanced Company Brain could have an effect on job redundancies
 I could imagine that once a Company Brain is mature, and it has deep access to data that describes the actions employees take in their daily work, it will become much easier to do the same work with fewer people. Agents could pick up a bigger part of the work in each role, because they would then understand not only what happens in the technical systems they have access to, but also how decisions get made.
 
 I am not sure this is what will happen. A lot depends on whether companies use that capacity to do more instead of to cut, and on how much of the tacit knowledge, judgement and accountability can be captured at all.
