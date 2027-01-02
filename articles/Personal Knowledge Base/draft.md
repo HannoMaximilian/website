@@ -17,7 +17,7 @@ When Andrej Karpathy shared his ["Second Brain"](https://gist.github.com/karpath
 ## Building my own personal knowledge base
 I used Karpathy's markdown file as my starting point. But I soon realized that I needed certain changes for the system to work better for me: my own structure, my own adapted skills, and general adjustments for my way of working. I spent a lot of time adjusting and extending it, and my own knowledge base has become the center of my work.
 
-**Deep dive (full-width box with tabs inside this chapter): My current Knowledge Base setup**
+**Deep dive (expandable box with tabs inside this chapter): My current Knowledge Base setup**
 
 *Tab "Structure":*
 
@@ -59,6 +59,8 @@ If I think about my knowledge base in a "visual" way, I see the typical graph of
 
 ## How my agents work with the knowledge base
 The root directory of my Knowledge Base is the starting point of all my agent sessions. When I start a new agent, it automatically reads the instructions in that root directory and understands that a lot of the information required for the task it is about to receive can be derived from this knowledge base. In my initial message to the agent, I typically start with "Look into the knowledge base to build the initial context". With the maturity of the knowledge base that I have today, this is often enough to make an agent very educated about the topic it should support me with.
+
+**Deep dive (expandable, interactive graphic): My agentic setup** - see `writing/personal-knowledge-base.html`; the graphic is a snapshot of an earlier version of `writing/agentic-setup.html`.
 
 Throughout a task, the agent is typically gathering new information, either because I share it directly with my agent, or because the agent finds that new information somewhere else. I therefore end all of my sessions with a standard skill that forces the agent to write all of the new information back into the knowledge base.
 

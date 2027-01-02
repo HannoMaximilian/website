@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
     <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
-    <link href="../style.css" rel="stylesheet">
+    <link href="../style.css?v=9" rel="stylesheet">
+    <link href="./agentic-snapshot.css?v=1" rel="stylesheet">
     <title>Thoughts on the personal knowledge base</title>
     <link rel="icon" href="../img/hz_3.png">
 
@@ -66,9 +67,9 @@
         <h4>Building my own personal knowledge base</h4>
         <p>I used Karpathy&rsquo;s markdown file as my starting point. But I soon realized that I needed certain changes for the system to work better for me: my own structure, my own adapted skills, and general adjustments for my way of working. I spent a lot of time adjusting and extending it, and my own knowledge base has become the center of my work.</p>
 
-        <aside class="deep-dive">
-            <p class="deep-dive-label">Deep dive</p>
-            <p class="deep-dive-title"><strong>My current Knowledge Base setup</strong></p>
+        <details class="deep-dive deep-dive-tabs">
+            <summary><span class="dd-label">Deep dive</span> My current Knowledge Base setup</summary>
+            <div class="deep-dive-body">
             <ul class="nav nav-tabs" role="tablist">
                 <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-pages" data-bs-toggle="tab" data-bs-target="#pane-pages" type="button" role="tab" aria-controls="pane-pages" aria-selected="true">Structure</button></li>
                 <li class="nav-item" role="presentation"><button class="nav-link" id="tab-skills" data-bs-toggle="tab" data-bs-target="#pane-skills" type="button" role="tab" aria-controls="pane-skills" aria-selected="false">Skills</button></li>
@@ -98,7 +99,8 @@
                     <p><strong>By working on topics.</strong> This is a big part of how the knowledge base is built. Whenever I work on a topic with an agent, it picks up new information in its interaction with me. When the task is done, I call the Close session skill, which makes sure that all of the new information gets written back into the knowledge base.</p>
                 </div>
             </div>
-        </aside>
+            </div>
+        </details>
 
 
         <p>I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old &ldquo;manual&rdquo; Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:</p>
@@ -112,6 +114,171 @@
 
         <h4>How my agents work with the knowledge base</h4>
         <p>The root directory of my Knowledge Base is the starting point of all my agent sessions. When I start a new agent, it automatically reads the instructions in that root directory and understands that a lot of the information required for the task it is about to receive can be derived from this knowledge base. In my initial message to the agent, I typically start with &ldquo;Look into the knowledge base to build the initial context&rdquo;. With the maturity of the knowledge base that I have today, this is often enough to make an agent very educated about the topic it should support me with.</p>
+        <details class="deep-dive deep-dive-graphic">
+            <summary><span class="dd-label">Deep dive</span> My agentic setup</summary>
+            <div class="deep-dive-body">
+            <p class="dd-hint">Click on the knowledge base, OmniGent, the transcription software or a group of skills for a short description.</p>
+<div id="agd">
+          <div class="agd-stage">
+
+            <!-- Top: everything goes through me; the transcription software is a companion I lean on heavily -->
+            <div class="agd-top">
+              <div class="agd-me">
+                <span class="agd-glyph agd-glyph-me">
+                  <img src="../img/writing/me.jpg" width="58" height="58" alt="Portrait of Hanno Zang">
+                </span>
+                <span class="agd-cap"><strong>Me</strong><br>I work with my agents directly</span>
+              </div>
+              <button type="button" class="agd-item agd-trans" data-id="transcription" aria-pressed="false">
+                <span class="agd-trans-glyph" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
+                </span>
+                <span class="agd-trans-cap"><strong>Personal transcription software</strong><br>I use it heavily</span>
+              </button>
+            </div>
+
+            <!-- Single connector: everything flows from me into the agents box -->
+            <svg width="12" height="30" class="agd-vintro" viewBox="0 0 12 30" aria-hidden="true"><line class="agd-dashline" x1="6" y1="2" x2="6" y2="24"/><path class="agd-arrow" d="M6 29 l-4.5 -7 h9 z"/></svg>
+
+            <!-- Core: knowledge base + org knowledge (left) - agents with OmniGent (middle) - skills (right) -->
+            <div class="agd-core">
+
+              <!-- LEFT column: knowledge base (clickable) + org knowledge (illustration) -->
+              <div class="agd-left">
+                <button type="button" class="agd-item agd-kb" data-id="kb" aria-pressed="false">
+                  <span class="agd-kb-art" aria-hidden="true">
+                    <svg width="150" height="92" viewBox="0 0 150 100">
+                      <defs>
+                        <radialGradient id="agdglow" cx="50%" cy="46%" r="55%"><stop offset="0" stop-color="#e3262b" stop-opacity=".22"/><stop offset="1" stop-color="#e3262b" stop-opacity="0"/></radialGradient>
+                      </defs>
+                      <rect x="0" y="0" width="150" height="100" rx="16" fill="url(#agdglow)"/>
+                      <path d="M12 74 Q48 58 78 70 T140 60 V92 H12 Z" fill="#e2d4bb" opacity=".65"/>
+                      <g fill="none" stroke="#2b2b2b" stroke-width="2.4" stroke-linecap="round" opacity=".85">
+                        <path d="M40 36 Q70 22 104 32"/>
+                        <path d="M40 36 Q52 60 75 58"/>
+                        <path d="M104 32 Q102 50 75 58"/>
+                        <path d="M75 58 Q50 64 34 74"/>
+                        <path d="M75 58 Q104 60 118 74"/>
+                      </g>
+                      <rect x="25" y="65" width="20" height="20" rx="5" transform="rotate(12 35 75)" fill="#2b2b2b"/>
+                      <circle cx="40" cy="36" r="13" fill="#e3262b"/>
+                      <circle cx="104" cy="32" r="10" fill="#2b2b2b"/>
+                      <circle cx="118" cy="74" r="11" fill="#e3262b"/>
+                      <circle cx="75" cy="58" r="11" fill="#fff" stroke="#2b2b2b" stroke-width="2.4"/>
+                    </svg>
+                  </span>
+                  <span class="agd-kb-text">
+                    <strong>Knowledge base</strong>
+                    <span>My Obsidian vault &middot; the one place where everything I know lives</span>
+                  </span>
+                </button>
+
+                <div class="agd-org">
+                  <span class="agd-org-art" aria-hidden="true">
+                    <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+                      <rect x="10" y="12" width="26" height="16" rx="4" fill="#2b2b2b" opacity=".12"/>
+                      <circle cx="60" cy="20" r="10" fill="#2b2b2b" opacity=".12"/>
+                      <rect x="84" y="9" width="22" height="22" rx="6" fill="#2b2b2b" opacity=".1"/>
+                      <line x1="36" y1="20" x2="50" y2="20" stroke="#2b2b2b" stroke-width="2" stroke-dasharray="2 4" opacity=".25"/>
+                      <line x1="70" y1="20" x2="84" y2="20" stroke="#2b2b2b" stroke-width="2" stroke-dasharray="2 4" opacity=".25"/>
+                    </svg>
+                  </span>
+                  <span class="agd-org-text">
+                    <strong>Org knowledge</strong>
+                    <span>read-only context for all agents</span>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Connectors between the left column and the agents box -->
+              <div class="agd-conn-col">
+                <div class="agd-conn agd-conn-ground">
+                  <svg width="56" height="14" class="agd-hlink" viewBox="0 0 56 14" aria-hidden="true">
+                    <line class="agd-dashline" x1="9" y1="7" x2="47" y2="7"/>
+                    <path class="agd-arrow" d="M2 7 l8 -4 v8 z"/>
+                    <path class="agd-arrow" d="M54 7 l-8 -4 v8 z"/>
+                  </svg>
+                  <span class="agd-conn-label">reads for context<br>writes back</span>
+                </div>
+                <div class="agd-conn agd-conn-org">
+                  <svg width="56" height="14" class="agd-hlink" viewBox="0 0 56 14" aria-hidden="true">
+                    <line class="agd-dashline" x1="5" y1="7" x2="47" y2="7"/>
+                    <path class="agd-arrow" d="M54 7 l-8 -4 v8 z"/>
+                  </svg>
+                  <span class="agd-conn-label">reads for<br>context only</span>
+                </div>
+              </div>
+
+              <!-- CENTER: Agents box with the OmniGent layer (the band is clickable) -->
+              <div class="agd-agents-box">
+                <span class="agd-agents-title">Agents</span>
+                <button type="button" class="agd-item agd-omni" data-id="omnigent" aria-pressed="false">
+                  <span class="agd-omni-head">OmniGent</span>
+                  <span class="agd-omni-sub">an abstraction layer across my agents</span>
+                  <span class="agd-robots" aria-hidden="true">
+                    <svg width="40" height="40" viewBox="0 0 40 40"><line x1="20" y1="4" x2="20" y2="9" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="3.2" r="2" fill="#e3262b"/><rect x="8" y="9" width="24" height="20" rx="8" fill="#2b2b2b"/><circle cx="15" cy="19" r="2.4" fill="#fff"/><circle cx="25" cy="19" r="2.4" fill="#fff"/></svg>
+                    <svg width="40" height="40" viewBox="0 0 40 40"><line x1="20" y1="4" x2="20" y2="9" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="3.2" r="2" fill="#e3262b"/><rect x="8" y="9" width="24" height="20" rx="8" fill="#2b2b2b"/><circle cx="15" cy="19" r="2.4" fill="#fff"/><circle cx="25" cy="19" r="2.4" fill="#fff"/></svg>
+                    <svg width="40" height="40" viewBox="0 0 40 40"><line x1="20" y1="4" x2="20" y2="9" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="3.2" r="2" fill="#e3262b"/><rect x="8" y="9" width="24" height="20" rx="8" fill="#2b2b2b"/><circle cx="15" cy="19" r="2.4" fill="#fff"/><circle cx="25" cy="19" r="2.4" fill="#fff"/></svg>
+                  </span>
+                </button>
+                <span class="agd-agents-cap">All agents, always grounded in the knowledge base</span>
+              </div>
+
+              <!-- Use connector: agents -> skills -->
+              <div class="agd-conn agd-conn-use">
+                <svg width="56" height="14" class="agd-hlink" viewBox="0 0 56 14" aria-hidden="true">
+                  <line class="agd-dashline" x1="5" y1="7" x2="47" y2="7"/>
+                  <path class="agd-arrow" d="M54 7 l-8 -4 v8 z"/>
+                </svg>
+                <span class="agd-conn-label">uses</span>
+              </div>
+
+              <!-- Skill groups (clickable, high level only) -->
+              <div class="agd-groups">
+                <button type="button" class="agd-item agd-group agd-g-build" data-id="kbskills" aria-pressed="false">
+                  <span class="agd-group-mark" aria-hidden="true"></span>
+                  <span class="agd-group-text">
+                    <strong>Skills for building the knowledge base</strong>
+                    <span>Maintain and build the knowledge base</span>
+                  </span>
+                  <span class="agd-group-chevron" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+                  </span>
+                </button>
+                <button type="button" class="agd-item agd-group agd-g-daily" data-id="daily" aria-pressed="false">
+                  <span class="agd-group-mark" aria-hidden="true"></span>
+                  <span class="agd-group-text">
+                    <strong>Skills for day-to-day work</strong>
+                    <span>My general day-to-day work</span>
+                  </span>
+                  <span class="agd-group-chevron" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+                  </span>
+                </button>
+                <button type="button" class="agd-item agd-group agd-g-org" data-id="org" aria-pressed="false">
+                  <span class="agd-group-mark" aria-hidden="true"></span>
+                  <span class="agd-group-text">
+                    <strong>Organizational skills</strong>
+                    <span>Provided and maintained by Databricks</span>
+                  </span>
+                  <span class="agd-group-chevron" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5 10.5 8 6 12.5"/></svg>
+                  </span>
+                </button>
+              </div>
+
+            </div>
+
+            <div class="agd-detail" aria-live="polite" hidden>
+              <p class="agd-detail-title"></p>
+              <div class="agd-detail-body"></div>
+            </div>
+
+          </div>
+        </div>
+            </div>
+        </details>
+
         <p>Throughout a task, the agent is typically gathering new information, either because I share it directly with my agent, or because the agent finds that new information somewhere else. I therefore end all of my sessions with a standard skill that forces the agent to write all of the new information back into the knowledge base.</p>
 
         <h4>What I want to do next</h4>
@@ -142,6 +309,7 @@
 
 
 
+<script src="./agentic-snapshot.js?v=1" defer></script>
 </body>
 
 <footer id="footer">

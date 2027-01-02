@@ -52,7 +52,9 @@ const at = (p, path) => norm(p.url()) === norm(B + path);
   await go('writing.html'); await click('a.article-card'); ok(at(p, 'writing/personal-knowledge-base.html'), 'writing -> article');
   await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'article page: relative navbar link');
   await go('writing/personal-knowledge-base.html');
+  await p.click('details.deep-dive-tabs summary');
   for (const [t, pane] of [['Skills', '#pane-skills'], ['Way of working', '#pane-way'], ['Structure', '#pane-pages']]) { await p.click(`.deep-dive button:text-is("${t}")`); await p.waitForTimeout(400); ok(await p.isVisible(pane), 'deep-dive tab: ' + t); }
+  await p.click('details.deep-dive-graphic summary'); await p.click('#agd [data-id="kb"]'); ok((await p.textContent('#agd .agd-detail-title')) === 'Knowledge base', 'article graphic deep dive: click shows description');
   await go('writing/agentic-setup.html'); await p.click('.ag2-item[data-id="kb"]'); ok((await p.textContent('.ag2-detail-title')) === 'Knowledge base', 'agentic overview: click shows description');
   await go('projects/website.html'); await click('nav a:text-is("About Me")'); ok(at(p, 'aboutme.html'), 'projects/ page: relative navbar link');
   await go('projects/website.html'); await click('#footer a:text-is("Datenschutz")'); ok(at(p, 'privacy_de.html'), 'projects/ page: relative footer link');
