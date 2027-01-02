@@ -497,7 +497,7 @@ a:hover {
 #ag2 *, #ag2 *::before, #ag2 *::after { box-sizing: border-box; }
 .ag2-stage {
   max-width: 900px; margin: 0 auto; padding: 30px 28px 32px;
-  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
   border-radius: 28px; font-family: Lato;
   background: radial-gradient(130% 92% at 50% -8%, #ffffff 0%, var(--ag2-sand2) 76%);
   box-shadow: 0 26px 60px -34px rgba(43, 43, 43, 0.45), inset 0 0 0 1px rgba(43, 43, 43, 0.06);
@@ -578,24 +578,25 @@ a:hover {
 .ag2-conn-label { font-size: 0.58rem; line-height: 1.3; letter-spacing: 0.03em; text-transform: uppercase; font-weight: 700; color: var(--ag2-red); text-align: center; }
 .ag2-hlink { display: block; }
 
-/* Agents box (illustration) with the OmniGent layer (clickable) inside it */
+/* Agents box (clickable) with the OmniGent layer as a plain illustration inside it */
 .ag2-agents-box {
-  flex: 1.3 1 230px; max-width: 320px; display: flex; flex-direction: column; align-items: center; gap: 8px;
+  flex: 1.3 1 230px; max-width: 320px; border: 0; cursor: pointer; font-family: Lato; color: var(--ag2-ink);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
   padding: 14px 16px 16px; border-radius: 26px; text-align: center;
   background: radial-gradient(120% 100% at 50% 0%, #ffffff 0%, #ece3d3 100%);
   box-shadow: 0 22px 46px -26px rgba(43, 43, 43, 0.45), inset 0 0 0 1px rgba(43, 43, 43, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
+.ag2-agents-box:hover { transform: translateY(-3px); box-shadow: 0 30px 56px -26px rgba(43, 43, 43, 0.5), inset 0 0 0 1.5px rgba(43, 43, 43, 0.3); }
+.ag2-agents-box.active { box-shadow: 0 24px 50px -26px rgba(43, 43, 43, 0.5), inset 0 0 0 2.5px var(--ag2-ink); }
 .ag2-agents-title { font-size: 1.05rem; font-weight: 700; color: var(--ag2-ink); letter-spacing: 0.02em; }
 .ag2-omni {
-  width: 100%; border: 0; cursor: pointer; font-family: Lato;
+  width: 100%;
   display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center;
   padding: 12px 14px 14px; border-radius: 18px;
   background: linear-gradient(180deg, #fbf7f1 0%, #f3ece0 100%);
   box-shadow: 0 10px 24px -18px rgba(43, 43, 43, 0.5), inset 0 0 0 1.5px rgba(227, 38, 43, 0.28);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.ag2-omni:hover { transform: translateY(-2px); box-shadow: 0 16px 30px -18px rgba(227, 38, 43, 0.45), inset 0 0 0 1.5px rgba(227, 38, 43, 0.5); }
-.ag2-omni.active { box-shadow: 0 16px 30px -18px rgba(227, 38, 43, 0.5), inset 0 0 0 2.5px var(--ag2-red); }
 .ag2-omni-head { font-size: 0.98rem; font-weight: 700; color: var(--ag2-red); letter-spacing: 0.02em; }
 .ag2-omni-sub { font-size: 0.7rem; line-height: 1.3; color: var(--ag2-muted); }
 .ag2-robots { display: flex; align-items: flex-end; justify-content: center; gap: 12px; margin-top: 8px; }
@@ -655,5 +656,5 @@ a:hover {
 
 @media (prefers-reduced-motion: reduce) {
   #ag2 .ag2-dashline { animation: none; }
-  #ag2 .ag2-kb, #ag2 .ag2-omni, #ag2 .ag2-group, #ag2 .ag2-trans, #ag2 .ag2-detail-text { transition: none; }
+  #ag2 .ag2-kb, #ag2 .ag2-agents-box, #ag2 .ag2-group, #ag2 .ag2-trans, #ag2 .ag2-detail-text { transition: none; }
 }
