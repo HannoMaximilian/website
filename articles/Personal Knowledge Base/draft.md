@@ -37,11 +37,15 @@ All of the notes are kept concise, and they link to each other. All of the notes
 
 **Question me.** A derived version of the grill-me skill from Matt Pocock, in which I am asked about certain things. I use it often when I do some work related to a given customer, initiative or topic, so this knowledge gets built while I need it.
 
+**Close session.** Whenever my agent works on something, it gets new information in its interaction with me. When the task is done, I call this skill to write the new information from the context back into the knowledge base.
+
 *Tab "Way of working":*
 
-I typically have one daily run, towards the end of my work day, in which I let the agent proactively search for new information, ask me questions and point out contradictions.
+Knowledge gets into my knowledge base in two ways, and I like to keep the distinction clear.
 
-On top of that, whenever I work on a topic and share new information with the agent, it is also the agent's task to bring that information into the knowledge base.
+**By working on the knowledge base itself.** I typically have one daily run, towards the end of my work day, in which I let the agent proactively search for new information, ask me questions and point out contradictions. Here I am building knowledge proactively.
+
+**By working on topics.** This is a big part of how the knowledge base is built. Whenever I work on a topic with an agent, it picks up new information in its interaction with me. When the task is done, I call the Close session skill, which makes sure that all of the new information gets written back into the knowledge base.
 
 I still spend quite some time to maintain the knowledge base. Not really for gathering raw information, but to bring clarity and to find new signal. While the work I spent maintaining my old "manual" Knowledge Base felt tedious and somehow irrelevant, I now have the feeling as if together with my agent, I am expanding the boundary of what I know. This happens basically in two different ways:
 - **Hunting contradictions:** Frequently running a skill that searches for contradictions surfaces things with unclarity. Being forced by an agent to resolve the contradiction often requires deep thought, and it leads to both me and the knowledge base being richer. I have given the agent clear criteria on which pieces of information are "important", where any contradiction needs to be brought to surface, and which are unimportant enough that they can sustain a level of ambiguity/imprecision that the agent will fix later once the underlying data is clearer.
