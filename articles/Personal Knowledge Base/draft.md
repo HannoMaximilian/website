@@ -61,8 +61,6 @@ Throughout a task, the agent is typically gathering new information, either beca
 ## What I want to do next
 Apart from the personal knowledge base, more and more people also can leverage a sort of "Company Brain". At Databricks, we get to use our own products, Genie One running on top of Unity Ontology. Thinking about Ontology feels a lot like the description of the personal knowledge base: a network of connected pieces of information, some "deterministic/fixed/governed" (Pages, Metric Views), some "automatic/derived/uncurated" (learned knowledge snippets).
 
-*These are my own views, not those of my employer.*
-
 Over the next weeks/months I plan to better integrate my personal knowledge base with the company brain. Thinking about the task literally "graphically", it seems obvious that I would need to establish connections between nodes from my personal knowledge base with the nodes of Unity Ontology. My current idea would be to have two different kinds of connections:
 - **Deterministic:** referencing specific things, like Pages
 - **Loosely:** declaring only the connecting point from my end, and trusting Genie One to make the connection dynamically (and if it makes a very strong one, have the agent convert it to a deterministic one)
